@@ -89,5 +89,7 @@
     "name": "Technical model review of the Haar–Hesse qutrit tradeoff",
     "reviewBody": "Claude Opus 5.5 examined the operational reduction and reported soundness within the stated model. It reproduced both endpoints, reran both full searches, and matched 74 of the 3280 first directions with a newly written search of different structure.",
     "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v1.0.0/process/RESEARCH-PATH.md"
-  }
+  },
+  "sameAs": "https://www.alphaxiv.org/abs/2611.qutrit-haar-hesse-tradeoff",
+  "identifier": "alphaXiv:2611.qutrit-haar-hesse-tradeoff"
 }

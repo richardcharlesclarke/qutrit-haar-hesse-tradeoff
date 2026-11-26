@@ -1,6 +1,6 @@
 # A sharp Haar–Hesse tradeoff for universal six-copy qutrit magic concentration
 
-Physics / Quantum Physics (`quant-ph`) · Preprint and computational supplement · 26 November 2026
+Physics / Quantum Physics (`quant-ph`) · Preprint and computational supplement · 26 November 2026 · [Read the preprint on alphaXiv](https://www.alphaxiv.org/abs/2611.qutrit-haar-hesse-tradeoff)
 
 With six identical copies of an unknown pure nonstabilizer qutrit, no one stabilizer protocol maximizes the probability of producing the exact Norrell state on every input. A protocol with optimal average success on a uniformly random pure input can reach **40%** on that average and **50%** on each of the nine Strange states. The largest possible guarantee on those nine states is **11/18** (61.11%). Attaining it lowers the maximum uniform-input average to **22/63** (34.92%).
 
