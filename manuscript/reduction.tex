@@ -1,0 +1,196 @@
+\section{From arbitrary circuits to three logical measurements}
+\label{sec:reduction}
+
+The argument has two steps. A symmetry of both input ensembles lets us
+measure a collective syndrome before running the circuit. We then follow the
+rank of each branch on the full syndrome space. The second step uses the
+operational stabilizer normal form of \cite{HHG} in the six-copy setting of
+\cite{first}. We give the argument because the upper bound depends on which
+physical circuits the search covers.
+
+\begin{lemma}[A common dephasing for the two objectives]
+\label{lem:simultaneous-twirl}
+Every allowed universal protocol has a universal protocol with the same
+pair $(H,S)$ that begins by measuring $X^{\otimes6}$ and $Z^{\otimes6}$.
+The latter protocol has success probability $S$ on each of the nine Strange
+rays.
+\end{lemma}
+\begin{proof}
+Write $P_\eta$ for the nine joint eigenprojectors, with $\eta=(p,q)$
+specifying eigenvalues $(\omega^p,\omega^q)$. The collective operators
+commute because $\omega^6=1$. For a one-qutrit displacement
+$W_{ab}=X^aZ^b$, write $U_{ab}=W_{ab}^{\otimes6}$. Character orthogonality
+in $\mathbb F_3^2$ gives, on the entire six-copy Hilbert space,
+\begin{equation}
+ \Delta(B)=\sum_\eta P_\eta B P_\eta
+   =\frac19\sum_{a,b\in\mathbb F_3} U_{ab} B U_{ab}^{\dagger}.
+ \label{eq:common-twirl}
+\end{equation}
+Indeed each $U_{ab}$ acts in sector $(p,q)$ by the scalar
+$\omega^{ap+bq}$. The group average fixes every diagonal block and
+annihilates all other blocks.
+
+Let $\mathcal E$ be the original success map, including its output
+corrections, and let $p_{\mathcal E}(\psi)$ be its success probability.
+Measuring the two collective operators and ignoring their outcomes
+implements $\mathcal E\circ\Delta$ when followed by the original circuit.
+By the right side of \eqref{eq:common-twirl}, its successful output on an
+input power is an average of outputs on the nine displaced input powers.
+All displacements preserve the pure nonstabilizer promise, so each term is
+supported on the target ray. The identity term gives success probability
+at least $p_{\mathcal E}(\psi)/9$. Haar measure is invariant under the
+displacements, and they permute the nine Strange rays transitively.
+Averaging the success probabilities therefore preserves both objectives
+and gives the constant probability $S$ on that orbit.
+\end{proof}
+
+\paragraph{Symmetric support and the zero syndrome.}
+Put $\mathcal S=\operatorname{Sym}^6(\mathbb C^3)$. Each $P_\eta$
+commutes with its projector $\Pi_{\mathcal S}$. For any corrected success
+map of a universally exact protocol, averaging over Haar inputs gives
+$\mathcal E(\Pi_{\mathcal S})=28H\,|N\rangle\langle N|$. Positivity of
+the contributions of the refined success histories implies
+$K\mathcal S\subseteq\mathbb C|N\rangle$ for each positive-weight
+refined success Kraus operator $K$ (almost surely for random histories).
+At a stabilizer input the corrected output of a resolved branch is itself
+a stabilizer vector or zero. It follows that $K$ kills all twelve
+single-qutrit stabilizer sixth powers. These observations also apply to
+the protocol with the preliminary measurement. In its sector $\eta$ the
+remaining branch operator must send $P_\eta\mathcal S$ into the target
+ray after correction. Keeping the syndrome record and the records of all
+other refined measurements is valid since contributions from different
+histories add as positive operators.
+
+For completeness, on the full physical space every sector has dimension
+$3^6/9=81$, since every nonidentity displacement has trace zero. Its
+symmetric-space multiplicity is four for $\eta=0$ and three otherwise.
+Indeed the trace of $U_{ab}$ on $\mathcal S$ for $(a,b)\ne(0,0)$ is the
+coefficient of $t^6$ in
+$[(1-t)(1-\omega t)(1-\omega^2t)]^{-1}=(1-t^3)^{-1}$, hence one.
+The identity trace is $28$. Fourier inversion gives the multiplicities.
+
+The four-dimensional trivial symmetric sector is spanned by stabilizer
+power sums. For $B$ ranging over the computational basis and the three
+bases with vectors
+$|s_{mb}\rangle=3^{-1/2}\sum_x\omega^{mx^2+bx}|x\rangle$ at fixed $m$,
+let $g_B=3^{-1/2}\sum_{s\in B}|s\rangle^{\otimes6}$. Both $X$ and $Z$
+permute each of these chosen bases up to cube-root phases, so all four
+$g_B$ lie in the trivial sector. The bases are mutually unbiased (the
+overlaps between different quadratic bases are length-three quadratic
+Gauss sums divided by three). Thus
+$|\langle g_B,g_{B'}\rangle|\le 9(1/\sqrt3)^6/3=1/9$ for distinct
+bases, and $\|g_B\|=1$. Their Gram matrix is strictly diagonally dominant.
+Every successful branch annihilates their span, so the trivial sector
+contributes to neither objective.
+
+The eight other sectors are equivalent for both priors. With the $F,D$
+conventions of Section~\ref{sec:modes}, $C=FD^{-p/q}$ sends $(p,q)$
+with $q\ne0$ to $(-q,0)$ under $C^{\otimes6}$. For $q=0$ use the
+identity. Parity $|x\rangle\mapsto|-x\rangle$ exchanges the two
+nonzero canonical frequencies. These rotations preserve Haar measure. They preserve the Strange ensemble
+because $F,D$ and parity fix the ray of $(|1\rangle-|2\rangle)/\sqrt2$
+and normalize the displacements. Sector
+probabilities remain included throughout. In particular a support bound
+for one canonical sector can be added across the eight sectors even when
+the protocol chooses a different continuation in each.
+
+\begin{lemma}[Operational tree reduction]
+\label{lem:full-tree}
+Assume that every free ancilla is a convex mixture of pure stabilizer
+states and that each nontrivial Pauli measurement resolves all three eigenvalues.
+After decoding a nontrivial sector, every refined success history with
+nonzero probability on a promised input contains exactly three
+rank-reducing measurements. These measure nontrivial logical Pauli
+directions on four, three and two qutrits, respectively. For any
+nonnegative linear combination of $H$ and $S$, the sector contribution
+is bounded by the maximum over adaptive trees of these three measurements
+with an exact, Clifford-correctable acceptance test at every leaf.
+\end{lemma}
+\begin{proof}
+Refine mixed free preparations into pure stabilizer preparations. Retain
+discarded registers in isolation and read each in the computational basis.
+At every terminal history, including an early declaration of success,
+read every register except the single designated output. Summing over
+the extra outcomes gives the same success map. A pure successful output
+forces every positive contribution to have that same support.
+
+Write $H_m=(\mathbb C^3)^{\otimes m}$, including $H_0=\mathbb C$.
+For a finite history $h$, let $K_h$ act on the entire decoded sector
+$H_4$. On each surviving branch maintain
+\[
+ K_h=\alpha_h V_h R_h,\qquad
+ V_h\phi=U_h(\phi\otimes |0^r\rangle),\qquad
+ R_h:H_4\longrightarrow H_m,\qquad R_hR_h^\dagger=I_{H_m}.
+\]
+Here $\alpha_h\ne0$ and $U_h$ is Clifford. Thus $K_h$ has rank $3^m$
+even when the ensemble at the node occupies a much smaller subspace.
+Initially $m=4$ and $R_h=I$. Clifford gates and stabilizer preparations
+only change the encoding.
+
+Pull each measured Pauli back through $U_h$, writing it as $L\otimes A$
+with the phase absorbed in its outcome labels. If $A$ fixes the ancilla
+ray, the outcome measures $L$ on $H_m$. A scalar $L$ gives a determined
+outcome. For a nonscalar $L$, let $D_j:H_m\to H_{m-1}$ denote projection
+to its $j$-eigenspace followed by Clifford decoding. Such a decoder exists
+because a nonzero Pauli direction can be carried to a single-site $Z$
+by a Clifford. The map satisfies $D_jD_j^\dagger=I$. The new logical map
+is $D_jR_h$, again onto with $(D_jR_h)(D_jR_h)^\dagger=I$, and the
+physical branch rank falls by a factor of three.
+
+If $A$ shifts the zero ancilla word by $a\ne0$, its three translates are
+orthogonal. Expanding the spectral projector of $L\otimes A$ then gives
+probability $1/3$ for every outcome on every normalized logical input.
+Up to the scalar amplitude $1/\sqrt3$, the outcome map in this frame is
+\[
+ \phi\longmapsto 3^{-1/2}\sum_{t\in\mathbb F_3}
+ \omega^{q(t)-jt}(L^t\phi)\otimes|ta\rangle ,
+\]
+where $q$ is quadratic. This is a Clifford encoding of the same logical
+state. Prepare a Fourier ancilla with the indicated quadratic phase,
+apply the controlled Pauli powers, and carry its label to $ta$ by a
+reversible linear coordinate change on the ancillas. Controlled shifts
+are linear and the controlled clock phases are quadratic in the labels.
+Hence $R_h$ remains unchanged after decoding this known isometry. The
+continuation may use the recorded outcome. Its three possible choices
+act on the same unnormalized logical ensemble with equal independent
+weights. Their weighted score cannot exceed the best of the three
+continuation scores. This argument is the ancilla measurement step of the
+prime-dimensional normal form \cite{HHG}.
+
+At a terminal refined history all garbage registers have fixed
+computational word $g$. Surjectivity of $R_h$ implies
+$\operatorname{ran}V_h\subseteq\mathbb C^3_{\rm out}\otimes
+\mathbb C|g\rangle$, whence $m\le1$. For $m=0$ the output is a
+stabilizer ray, which cannot give an exact Norrell success. For $m=1$
+the inclusion is equality. On the output factor, $V_h$ implements a
+one-qutrit unitary $T$. The physical Paulis $U_h(X\otimes I)U_h^\dagger$
+and $U_h(Z\otimes I)U_h^\dagger$ preserve this image and intertwine
+the logical $X,Z$ with $TXT^\dagger,TZT^\dagger$. Their garbage factors
+fix $|g\rangle$ up to phase, so the two restrictions to the output are
+Paulis up to phase. Thus $T$ is Clifford. A productive path runs from
+$m=4$ to $m=1$ and makes exactly three of the rank-reducing measurements
+described above.
+
+In any fixed decoding convention a physical Clifford between informative
+measurements can be absorbed into the choice of the next logical Pauli.
+Two Clifford decoders of an eigenspace identify its logical Pauli group
+(the centralizer of the measured Pauli modulo its stabilizer) with the
+Pauli group on the surviving qutrits. Their change of coordinates
+therefore normalizes that group. Enumerating all projective directions at
+the next node covers every such change of decoder. Each child can choose its subsequent
+directions independently. In maximizing the upper bound we may reject any
+branch and retain any leaf that obeys the exactness test. This allows
+trees with zero success on some promised inputs.
+
+For a bounded number of time steps this proves the assertion by backward
+induction, since rank-preserving random outcomes and independent classical
+coins give convex combinations of continuation scores. With a continuous
+random seed, the nonnegative total leakage outside the target at
+$\Pi_{\mathcal S}$ has zero expectation. It therefore vanishes for
+almost every seed, simultaneously on the full symmetric input subspace.
+Finally truncate an unbounded protocol at step $b$ by rejecting histories
+still in progress. The bound applies to each truncation, which retains
+per-leaf exactness. Heralded success is the increasing union of finite
+terminating histories, so monotone convergence gives the same bound in
+the limit.
+\end{proof}

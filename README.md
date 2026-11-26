@@ -1,0 +1,31 @@
+# A sharp Haar–Hesse tradeoff for universal six-copy qutrit magic concentration
+
+Physics / Quantum Physics (`quant-ph`) · Preprint and computational supplement · 26 November 2026
+
+With six identical copies of an unknown pure nonstabilizer qutrit, no one stabilizer protocol maximizes the probability of producing the exact Norrell state on every input. A protocol with optimal average success on a uniformly random pure input can reach **40%** on that average and **50%** on each of the nine Strange states. The largest possible guarantee on those nine states is **11/18** (61.11%). Attaining it lowers the maximum uniform-input average to **22/63** (34.92%).
+
+For Haar-average success `H` and mean success `S` on the nine Strange states of the Hesse SIC, the sharp inequalities are `H ≤ 2/5`, `S ≤ 11/18`, and `35H + 16S ≤ 22`. Randomly choosing between the two endpoint circuits attains every point on the frontier. Replacing the nine-state mean with their minimum gives the same frontier. Each protocol must return the fixed target on every success and succeed with positive probability on every pure nonstabilizer input. The optimal success on one specified Strange state remains open under these rules.
+
+**Research direction and correspondence**
+
+Dr Richard Clarke · [richardcharlesclarke@gmail.com](mailto:richardcharlesclarke@gmail.com)
+
+## Read and reproduce
+
+- [Paper (PDF)](manuscript/qutrit-tradeoff.pdf) · [Main LaTeX source](manuscript/qutrit-tradeoff.tex) · [Reduction from circuits to measurements](manuscript/reduction.tex)
+- [Reproduction instructions](verification/README.md) · [Scores for all first measurement directions](verification/root-scores.tsv) · [Endpoint circuits and records](verification/endpoints.tsv)
+- [Research direction, AI use and technical review](process/RESEARCH-PATH.md) · [Selected research prompts](process/USER-PROMPTS.md) · [Prior work and search receipts](process/PRIOR-WORK.md) · [Article metadata](metadata.json) · [Checksums](SHA256SUMS)
+
+Run this command from the repository root with Python 3.9+ and a C++17 compiler.
+
+```sh
+python3 -B verification/reproduce.py
+```
+
+The two implementations compare 3,280 first measurements for each of three objectives. Both use the same recursion on decoded columns. Section 3 establishes when that recursion bounds arbitrary adaptive stabilizer circuits. The hypotheses require that every Pauli measurement resolve its three eigenvalues and that free mixed ancillas be convex mixtures of pure stabilizer states.
+
+## Citation and reuse
+
+*A sharp Haar–Hesse tradeoff for universal six-copy qutrit magic concentration*. 26 November 2026. Version 1.0.0. Please cite the title and version. Dr Richard Clarke is the correspondence contact. [Versioned paper, source and data](https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v1.0.0)
+
+The depositor dedicates the manuscript and accompanying material under CC0 1.0 to the extent that he holds the rights. Third-party works retain their own terms. [CC0 1.0 Universal](LICENSE)

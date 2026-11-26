@@ -1,0 +1,312 @@
+{
+  "date": "2026-11-26",
+  "results": [
+    {
+      "catalog": "arXiv Atom",
+      "query": "(all:qutrit OR all:qudit) AND (all:\"magic state concentration\" OR all:\"magic concentration\")",
+      "url": "https://export.arxiv.org/api/query?search_query=%28all%3Aqutrit+OR+all%3Aqudit%29+AND+%28all%3A%22magic+state+concentration%22+OR+all%3A%22magic+concentration%22%29&max_results=40",
+      "status": 200,
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog": "arXiv Atom",
+      "query": "(all:Norrell OR all:Norell) AND (all:pointwise OR all:concentration OR all:tradeoff)",
+      "url": "https://export.arxiv.org/api/query?search_query=%28all%3ANorrell+OR+all%3ANorell%29+AND+%28all%3Apointwise+OR+all%3Aconcentration+OR+all%3Atradeoff%29&max_results=40",
+      "status": 200,
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog": "arXiv Atom",
+      "query": "(all:\"Hesse SIC\" OR all:\"Hesse-SIC\") AND (all:distillation OR all:concentration OR all:magic)",
+      "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22Hesse+SIC%22+OR+all%3A%22Hesse-SIC%22%29+AND+%28all%3Adistillation+OR+all%3Aconcentration+OR+all%3Amagic%29&max_results=40",
+      "status": 200,
+      "count": 0,
+      "results": []
+    },
+    {
+      "catalog": "arXiv Atom",
+      "query": "ti:\"Universal magic state concentration\"",
+      "url": "https://export.arxiv.org/api/query?search_query=ti%3A%22Universal+magic+state+concentration%22&max_results=40",
+      "status": 200,
+      "count": 1,
+      "results": [
+        {
+          "title": "Universal magic state concentration",
+          "source": "http://arxiv.org/abs/2608.13376v2"
+        }
+      ]
+    },
+    {
+      "catalog": "OpenAlex",
+      "query": "Works citing Rizzo\u2013Leone",
+      "url": "https://api.openalex.org/works?filter=cites%3AW7203488231&per_page=100&select=id%2Cdoi%2Cdisplay_name",
+      "status": 200,
+      "count": 4,
+      "results": [
+        {
+          "title": "All you need is the universal correlation detector: A unified approach to universalize communication protocols over quantum channels",
+          "source": "https://doi.org/10.48550/arxiv.2609.29954"
+        },
+        {
+          "title": "The limits of magic-state distillation",
+          "source": "https://doi.org/10.48550/arxiv.2610.31115"
+        },
+        {
+          "title": "Magic of Dicke states: density, cost and yield",
+          "source": "https://doi.org/10.48550/arxiv.2611.17623"
+        },
+        {
+          "title": "Entanglement distillation, nonlocal magic, and state sharing in an isospectral non-Hermitian bipartite model",
+          "source": "https://doi.org/10.48550/arxiv.2611.21490"
+        }
+      ]
+    },
+    {
+      "catalog": "OpenAlex",
+      "query": "Works citing Wang\u2013Wilde\u2013Su, qutrit filtered",
+      "url": "https://api.openalex.org/works?filter=cites%3AW2905811380&per_page=100&select=id%2Cdoi%2Cdisplay_name&search=qutrit",
+      "status": 200,
+      "count": 50,
+      "results": [
+        {
+          "title": "Qutrit and ququint magic states",
+          "source": "https://doi.org/10.1103/physreva.102.042409"
+        },
+        {
+          "title": "Low Overhead Qutrit Magic State Distillation",
+          "source": "https://doi.org/10.22331/q-2025-06-12-1768"
+        },
+        {
+          "title": "Qutrit Metaplectic Gates Are a Subset of Clifford+T",
+          "source": "https://doi.org/10.4230/lipics.tqc.2022.12"
+        },
+        {
+          "title": "Search for high-threshold qutrit magic-state distillation routines",
+          "source": "https://doi.org/10.1103/61q5-f754"
+        },
+        {
+          "title": "Optimal diagonal qutrit gates for creating Wigner negativity",
+          "source": "https://doi.org/10.1016/j.physleta.2022.128620"
+        },
+        {
+          "title": "A Normal Form for Single-Qutrit Clifford+T Operators",
+          "source": "https://openalex.org/W2792282602"
+        },
+        {
+          "title": "Quantum magic and computational complexity in the neutrino sector",
+          "source": "https://doi.org/10.1103/physrevresearch.7.023228"
+        },
+        {
+          "title": "Magic state distillation with the ternary Golay code",
+          "source": "https://doi.org/10.1098/rspa.2020.0187"
+        },
+        {
+          "title": "Asymptotic Entanglement Hiding under Stabilizer Restrictions",
+          "source": "https://doi.org/10.48550/arxiv.2608.18440"
+        },
+        {
+          "title": "Dissipation of Spekkens' generalized contextuality under decoherence: The classical limit",
+          "source": "https://doi.org/10.1103/ng5j-lw7n"
+        },
+        {
+          "title": "A computable and faithful Wk-based fidelity monotone in the magic resource theory",
+          "source": "https://doi.org/10.1016/j.physleta.2026.132045"
+        },
+        {
+          "title": "Optimality of T-gate for generating magic resource",
+          "source": "https://doi.org/10.1088/1572-9494/acaf28"
+        },
+        {
+          "title": "Stabilizer R\u00e9nyi entropy on qudits",
+          "source": "https://doi.org/10.1007/s11128-023-04186-9"
+        },
+        {
+          "title": "Mutual mana: Converting local magic into correlations via discrete beamsplitters",
+          "source": "https://doi.org/10.1016/j.aop.2026.170608"
+        },
+        {
+          "title": "Quantifying magic resource via quantum Jensen\u2013Shannon divergence",
+          "source": "https://doi.org/10.1088/1751-8121/ad9a28"
+        },
+        {
+          "title": "Magic-Resource Generating Power of Quantum Channels",
+          "source": "https://doi.org/10.2991/978-94-6463-463-1_8"
+        },
+        {
+          "title": "Extremizing Measures of Magic on Pure States by Clifford-stabilizer States",
+          "source": "https://doi.org/10.48550/arxiv.2512.19657"
+        },
+        {
+          "title": "Functional analytic insights into irreversibility of quantum resources",
+          "source": "https://doi.org/10.48550/arxiv.2211.15678"
+        },
+        {
+          "title": "Quantifying the magic of quantum channels",
+          "source": "https://doi.org/10.1088/1367-2630/ab451d"
+        },
+        {
+          "title": "Mana and thermalization: Probing the feasibility of near-Clifford Hamiltonian simulation",
+          "source": "https://doi.org/10.1103/physrevb.106.125130"
+        },
+        {
+          "title": "Conformal field theories are magical",
+          "source": "https://doi.org/10.1103/physrevb.103.075145"
+        },
+        {
+          "title": "Constraints on magic state protocols from the statistical mechanics of Wigner negativity",
+          "source": "https://doi.org/10.1038/s41534-022-00551-1"
+        },
+        {
+          "title": "A Normal Form for Single-Qudit Clifford+$T$ Operators",
+          "source": "https://doi.org/10.48550/arxiv.2011.07970"
+        },
+        {
+          "title": "Limitations of Classically Simulable Measurements for Quantum State Discrimination",
+          "source": "https://doi.org/10.1103/physrevlett.133.010202"
+        },
+        {
+          "title": "Quantifying magic via quantum (\u03b1, \u03b2) Jensen\u2013Shannon divergence",
+          "source": "https://doi.org/10.1088/1572-9494/ae418d"
+        },
+        {
+          "title": "Quantum Complexity and New Directions in Nuclear Physics and High-Energy Physics Phenomenology",
+          "source": "https://doi.org/10.48550/arxiv.2604.26376"
+        },
+        {
+          "title": "Quantifying the magic resources of quantum channels via the discrete Wigner functions",
+          "source": "https://doi.org/10.1360/csb-2025-5567"
+        },
+        {
+          "title": "Enhancement of nonstabilizerness within indefinite causal order",
+          "source": "https://doi.org/10.1103/physreva.109.062428"
+        },
+        {
+          "title": "A trace distance-based geometric analysis of the stabilizer polytope for few-qubit systems",
+          "source": "https://doi.org/10.1016/j.physleta.2026.131417"
+        },
+        {
+          "title": "Geometric R\u00e9nyi Divergence and its Applications in Quantum Channel Capacities",
+          "source": "https://doi.org/10.1007/s00220-021-04064-4"
+        },
+        {
+          "title": "Mixed-state additivity properties of magic monotones based on quantum relative entropies for single-qubit states and beyond",
+          "source": "https://doi.org/10.22331/q-2024-10-04-1492"
+        },
+        {
+          "title": "Many-Body Magic Via Pauli-Markov Chains\u2014From Criticality to Gauge Theories",
+          "source": "https://doi.org/10.1103/prxquantum.4.040317"
+        },
+        {
+          "title": "Conditional Error Exponents of Probabilistic Quantum Resource Distillation",
+          "source": "https://doi.org/10.48550/arxiv.2609.06688"
+        },
+        {
+          "title": "Spectral properties versus magic generation in T -doped random Clifford circuits",
+          "source": "https://doi.org/10.1103/557f-6tpb"
+        },
+        {
+          "title": "How to improve the discrimination power of classically simulable measurements?",
+          "source": "https://doi.org/10.48550/arxiv.2607.19070"
+        },
+        {
+          "title": "Fundamental limitations on distillation of quantum channel resources",
+          "source": "https://doi.org/10.1038/s41467-021-24699-0"
+        },
+        {
+          "title": "General Quantum Resource Theories: Distillation, Formation and Consistent Resource Measures",
+          "source": "https://doi.org/10.22331/q-2020-11-01-355"
+        },
+        {
+          "title": "Quantifying multiqubit magic channels with completely stabilizer-preserving operations",
+          "source": "https://doi.org/10.1103/physreva.106.042422"
+        },
+        {
+          "title": "Indistinguishability of quantum channels by using classically simulable measurements",
+          "source": "https://doi.org/10.1088/1751-8121/ae8810"
+        },
+        {
+          "title": "Chirality, magic, and quantum correlations in multipartite quantum states",
+          "source": "https://doi.org/10.21468/scipostphys.20.3.066"
+        },
+        {
+          "title": "Report on scipost_202512_00003v1",
+          "source": "https://doi.org/10.21468/scipost.report.12678"
+        },
+        {
+          "title": "Developing techniques for Simulation of SU(3) Quantum Field Theories on State-of-the-Art Quantum Devices",
+          "source": "https://doi.org/10.48550/arxiv.2502.02502"
+        },
+        {
+          "title": "Gottesman-Knill limit on one-way communication complexity: Tracing the quantum advantage down to magic resources",
+          "source": "https://doi.org/10.1103/x741-4kd1"
+        },
+        {
+          "title": "General Entropic Constraints on Calderbank-Shor-Steane Codes within Magic Distillation Protocols",
+          "source": "https://doi.org/10.1103/prxquantum.4.020359"
+        },
+        {
+          "title": "The axiomatic and the operational approaches to resource theories of magic do not coincide",
+          "source": "https://doi.org/10.1063/5.0085774"
+        },
+        {
+          "title": "Efficient Approximation of Regularized Relative Entropies and Applications",
+          "source": "https://doi.org/10.1109/tit.2026.3661603"
+        },
+        {
+          "title": "One-Shot Yield-Cost Relations in General Quantum Resource Theories",
+          "source": "https://doi.org/10.1103/prxquantum.3.010348"
+        },
+        {
+          "title": "The Complementary Information Principle of Quantum Mechanics",
+          "source": "https://doi.org/10.48550/arxiv.1908.07694"
+        },
+        {
+          "title": "Quantum Trajectories: Ergodicity, Perturbative Dynamics, and Stationary Response",
+          "source": "https://doi.org/10.48550/arxiv.2606.13470"
+        },
+        {
+          "title": "Quantum fidelity estimation in the resource theory of nonstabilizerness",
+          "source": "https://doi.org/10.1103/l8tq-hhxk"
+        }
+      ]
+    },
+    {
+      "catalog": "alphaXiv web search",
+      "query": "qutrit magic concentration",
+      "url": "https://www.alphaxiv.org/search?q=qutrit+magic+concentration",
+      "status": 404,
+      "error": "404 Client Error: Not Found for url: https://www.alphaxiv.org/search?q=qutrit+magic+concentration"
+    },
+    {
+      "catalog": "alphaXiv web search",
+      "query": "Norrell qutrit",
+      "url": "https://www.alphaxiv.org/search?q=Norrell+qutrit",
+      "status": 404,
+      "error": "404 Client Error: Not Found for url: https://www.alphaxiv.org/search?q=Norrell+qutrit"
+    },
+    {
+      "catalog": "alphaXiv",
+      "query": "First qutrit paper full text",
+      "url": "https://www.alphaxiv.org/abs/2611.six-copy-qutrit-magic-concentration.md",
+      "status": 200,
+      "relevant_lines": [
+        "Optimal copy number and Haar yield for exact qutrit magic concentration Research direction and"
+      ],
+      "open_question_present": true
+    },
+    {
+      "catalog": "Zenodo",
+      "query": "Lai public deposit and version",
+      "url": "https://zenodo.org/api/records/23334668",
+      "status": 200,
+      "title": "Stabilizer-fidelity bounds on the regularized relative entropy of magic of the Strange state, and the asymptotic irreversibility of the Strange\u2013Norrell cycle",
+      "record_id": 23334668,
+      "publication_date": "2026-10-13",
+      "files": [
+        "PAPER M.pdf"
+      ]
+    }
+  ]
+}

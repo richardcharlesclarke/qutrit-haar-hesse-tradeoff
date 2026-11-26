@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-26",
+  "results": [
+    {
+      "catalog": "alphaXiv",
+      "query": "AI Track recent public feed",
+      "url": "https://www.alphaxiv.org/ai-track?sort=Recent",
+      "status": 200,
+      "title": "AI Track | alphaXiv",
+      "results": []
+    },
+    {
+      "catalog": "alphaXiv",
+      "query": "Submissions archive",
+      "url": "https://www.alphaxiv.org/submissions",
+      "status": 200,
+      "title": "Submissions | alphaXiv",
+      "results": []
+    },
+    {
+      "catalog": "Zenodo",
+      "query": "Lai public deposit and version",
+      "url": "https://zenodo.org/api/records/23334668",
+      "status": 200,
+      "title": "Stabilizer-fidelity bounds on the regularized relative entropy of magic of the Strange state, and the asymptotic irreversibility of the Strange–Norrell cycle",
+      "record_id": 23334668,
+      "publication_date": "2026-10-13",
+      "files": [
+        "PAPER M.pdf"
+      ]
+    },
+    {
+      "catalog": "GitHub code",
+      "query": "\"Norrell\" \"Haar\" language:TeX",
+      "url": "https://api.github.com/search/code?q=%22Norrell%22+%22Haar%22+language%3ATeX&per_page=50",
+      "status": 200,
+      "count": 0,
+      "returned": 0,
+      "results": []
+    },
+    {
+      "catalog": "GitHub code",
+      "query": "\"Norell\" \"concentration\" language:TeX",
+      "url": "https://api.github.com/search/code?q=%22Norell%22+%22concentration%22+language%3ATeX&per_page=50",
+      "status": 200,
+      "count": 10,
+      "returned": 10,
+      "results": [
+        {
+          "path": "arcvix-cross-language-verified-safety.tex",
+          "source": "https://github.com/hyperpolymath/proven/blob/d5eb0bf66538c15d8ed88ced95edf7c2b70cbc81/arcvix-cross-language-verified-safety.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "\\textbf{\\proven{",
+            "name_context": "SP}, 2009. \\bibitem{norell2008agda} U.~Norell. \\newblock Dependently Typed Programming in {Agda}. \\newblock In"
+          }
+        },
+        {
+          "path": "qualifying_exam/mainEN.tex",
+          "source": "https://github.com/marwincarmo/mestrado/blob/0e7a95df343201ea103d97eeb1b5177935d9bbb6/qualifying_exam/mainEN.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "Cross-cultural adaptation and psychometric studies of the Dysfunctional Beliefs and Attitudes about Sleep scale and the Sleep Problem Acceptance Questionnaire",
+            "name_context": "his association (\\protect\\hyperlink{ref-norell-clarke2021}{Norell-Clarke et al., 2021}). The Microanalytic mode"
+          }
+        },
+        {
+          "path": "thesis/Sections/Theory/tribology.tex",
+          "source": "https://github.com/mikkelme/MastersThesis/blob/040ecb48808ef22febe7fc4cc55b2a3d2435a2a6/thesis/Sections/Theory/tribology.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "",
+            "name_context": "dy of the 2D Frenkel-Kontorova model by Norell et al.~\\cite{FK2D} showed that the behavior was highly dependent"
+          }
+        },
+        {
+          "path": "PAPER_ADDITIVE.tex",
+          "source": "https://github.com/moazzamak/sprig-public/blob/14ae9aff2a099564163d971c33611de3065e87b9/PAPER_ADDITIVE.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "",
+            "name_context": ""
+          }
+        },
+        {
+          "path": "doc/genesetdp.tex",
+          "source": "https://github.com/statisticalbiotechnology/genesetdp/blob/6985bdf77638bcc0c5ba4647350ee1dd6c37ad84/doc/genesetdp.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "",
+            "name_context": ""
+          }
+        },
+        {
+          "path": "chapters/quantum_algorithms.tex",
+          "source": "https://github.com/rcapp2506/PhDThesis/blob/b16f02e6efaefce23ba4fe9de3549164cb1f5173/chapters/quantum_algorithms.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "",
+            "name_context": ""
+          }
+        },
+        {
+          "path": "editable-corpus/prepared-jobs/S9-ahl129-boundslinv/r002/package-root-r002/items/publisher-bibliography.tex",
+          "source": "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/prepared-jobs/S9-ahl129-boundslinv/r002/package-root-r002/items/publisher-bibliography.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "",
+            "name_context": ""
+          }
+        },
+        {
+          "path": "editable-corpus/prepared-jobs/S9-ahl129-boundslinv/r002/package-root-r002/items/L27004_author_proof.tex",
+          "source": "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/prepared-jobs/S9-ahl129-boundslinv/r002/package-root-r002/items/L27004_author_proof.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "Resolvent norm bound for the Langevin dynamics generator under Poincare assumptions on the invariant measure and momentum measure",
+            "name_context": ""
+          }
+        },
+        {
+          "path": "editable-corpus/prepared-jobs/S9-ahl129-adl-resolvent/r002/package-root-r002/items/publisher-bibliography.tex",
+          "source": "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/prepared-jobs/S9-ahl129-adl-resolvent/r002/package-root-r002/items/publisher-bibliography.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "",
+            "name_context": ""
+          }
+        },
+        {
+          "path": "editable-corpus/prepared-jobs/S9-ahl129-adl-resolvent/r002/package-root-r002/items/L27007_author_proof.tex",
+          "source": "https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/prepared-jobs/S9-ahl129-adl-resolvent/r002/package-root-r002/items/L27007_author_proof.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "Resolvent norm bound for adaptive Langevin dynamics with Nose-Hoover thermostatted friction, uniform in the friction and time-scale separation",
+            "name_context": ""
+          }
+        }
+      ]
+    },
+    {
+      "catalog": "GitHub code",
+      "query": "\"Norrell\" \"pointwise\" language:TeX",
+      "url": "https://api.github.com/search/code?q=%22Norrell%22+%22pointwise%22+language%3ATeX&per_page=50",
+      "status": 200,
+      "count": 2,
+      "returned": 2,
+      "results": [
+        {
+          "path": "campaign/literature/magic/2605.28586/main.tex",
+          "source": "https://github.com/tobiasosborne/QIP-submission/blob/ec45543c569858644bfbc16aed877010c90d1de2/campaign/literature/magic/2605.28586/main.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "\\LARGE\\bf Stabilizer rank bounds for magic-state orbits",
+            "name_context": "ewcommand{\\Hth}{\\ket{H_3}} \\newcommand{\\Norrell}{\\ket{\\mathbb{N}}} \\newcommand{\\Tth}{\\ket{T_3}} \\newcommand{\\ome"
+          }
+        },
+        {
+          "path": "prop3.tex",
+          "source": "https://github.com/oxr/hdtt230712/blob/81b63a39b339d414460e6e833ed272b825f55981/prop3.tex",
+          "inspection": {
+            "status": 200,
+            "title_if_extracted": "",
+            "name_context": "and Agda developers (Andreas Abel, Ulf Norrell). The technical challenges we face are to restrict pattern match"
+          }
+        }
+      ]
+    }
+  ],
+  "alphaXiv_live_homepage": {
+    "surface": "https://www.alphaxiv.org/",
+    "method": "Native Papers autocomplete, checked directly in Chrome",
+    "queries": [
+      {
+        "query": "qutrit magic concentration",
+        "visible_papers": [
+          "Optimal copy number and Haar yield for exact qutrit magic concentration"
+        ]
+      },
+      {
+        "query": "Norrell state",
+        "visible_papers": []
+      }
+    ],
+    "scope": "Title suggestions only. No AI-generated search answer requested."
+  }
+}

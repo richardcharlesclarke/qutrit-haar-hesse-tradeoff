@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+title: "A sharp Haar–Hesse tradeoff for universal six-copy qutrit magic concentration — verification software"
+message: "This citation describes the verification software. For the paper, cite its title and version as given in README.md. Dr Richard Clarke is the correspondence contact."
+version: "1.0.0"
+date-released: 2026-11-26
+repository-code: "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff"
+url: "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v1.0.0"
+license: CC0-1.0
+authors:
+  - name: "OpenAI Codex"
+  - name: "Anthropic Claude Opus 5.5"
+contact:
+  - given-names: Richard
+    family-names: Clarke
+    email: richardcharlesclarke@gmail.com
+keywords:
+  - qutrit
+  - magic state concentration
+  - Hesse SIC
+  - stabilizer protocol
+  - computer-assisted proof
