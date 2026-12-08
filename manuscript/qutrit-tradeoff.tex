@@ -5,7 +5,7 @@
 \usepackage{amsmath,amssymb,amsthm,booktabs,microtype,xcolor,graphicx}
 \usepackage{hyperref}
 \definecolor{link}{HTML}{155263}
-\hypersetup{colorlinks=true,allcolors=link,pdftitle={A sharp Haar--Hesse tradeoff for universal six-copy qutrit magic concentration},pdfauthor={}}
+\hypersetup{colorlinks=true,allcolors=link,pdftitle={A sharp Haar--Hesse tradeoff for universal six-copy qutrit magic concentration},pdfauthor={OpenAI Codex}}
 \setlength{\emergencystretch}{1.6em}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -24,31 +24,31 @@
 {\LARGE\bfseries A sharp Haar--Hesse tradeoff for universal\\[3pt]
  six-copy qutrit magic concentration\par}
 \vspace{9pt}
+OpenAI Codex\\[3pt]
 Research direction and correspondence: Dr Richard Clarke\\
 \href{mailto:richardcharlesclarke@gmail.com}{richardcharlesclarke@gmail.com}\\[3pt]
-26 November 2026
+Version 2 $\cdot$ 1 December 2026
 \end{center}
 
 \begin{abstract}
 Given six copies of an unknown pure nonstabilizer qutrit, how often can a single stabilizer protocol herald an exact Norrell state? We compare its average success $H$ on Haar-random pure inputs with its average success $S$ on the nine Strange states of the Hesse symmetric informationally complete set. Every universal protocol obeys $H\le 2/5$, $S\le 11/18$, and $35H+16S\le 22$. The undominated pairs form the entire segment from $(2/5,1/2)$ to $(22/63,11/18)$. The same frontier holds for worst-case success on the nine states. A finite protocol attains each endpoint with positive probability of success on every pure nonstabilizer input. Consequently no single six-copy protocol maximizes success separately at every input. The upper bounds use invariance of both ensembles under collective Weyl displacements, a branchwise reduction of arbitrary adaptive stabilizer circuits, and an exhaustive integer calculation.
 \end{abstract}
 
-\section{Two objectives for one physical protocol}
-A source emits six copies of the same unknown pure qutrit. A fixed circuit can use qutrit Clifford unitaries, stabilizer ancillas, full spectral Pauli measurements, classical randomness and feedforward, postselection, and discards. A nontrivial Pauli measurement resolves its three eigenvalues. The circuit heralds success and returns one qutrit with target state $\N=(\ket1+\ket2)/\sqrt2$, a representative of the Norrell orbit \cite{Veitch,Prakash}. All probabilities include the probability of the herald. A protocol with success map $\mathcal E$ is \emph{universally exact} if
+\section{Two objectives for one physical protocol}\label{sec:intro}
+A source emits six copies of the same unknown pure qutrit state $\psi$. One fixed stabilizer circuit must handle whatever arrives. It can use qutrit Clifford unitaries, stabilizer ancillas, full spectral Pauli measurements, classical randomness and feedforward, postselection, and discards. A nontrivial Pauli measurement resolves its three eigenvalues. The circuit either rejects or heralds success and returns one qutrit, which must then be exactly in the target state $\N=(\ket1+\ket2)/\sqrt2$, a representative of the Norrell orbit \cite{Veitch,Prakash}. All probabilities include the probability of the herald. Write $\mathcal E$ for the success map of a protocol, the completely positive map obtained by keeping its accepted histories. The protocol is \emph{universally exact} if
 \[
  \mathcal E(\rho_\psi^{\otimes6})=p(\psi)\ket N\!\bra N,\qquad
  p(\psi)>0
 \]
-for every normalized pure nonstabilizer $\psi$, where $\rho_\psi=\ket\psi\!\bra\psi$. The circuit, its acceptance table and its corrections are fixed independently of the input. Continuity extends the ray condition to stabilizer inputs, and preservation of stabilizers forces success probability zero there.
+for every normalized pure nonstabilizer $\psi$, where $\rho_\psi=\ket\psi\!\bra\psi$. The circuit, its acceptance table and its corrections are fixed independently of the input. So the same protocol must be exact on success, and must succeed with positive probability, at every pure nonstabilizer input. We call $p$ its success curve. Continuity extends the ray condition to stabilizer inputs, and preservation of stabilizers forces success probability zero there.
 
-Let $X\ket j=\ket{j+1}$ and $Z\ket j=\omega^j\ket j$, with $\omega=e^{2\pi i/3}$ and all labels in $\F$. The Strange state $\ket{s}=(\ket1-\ket2)/\sqrt2$ and its translates $\ket{s_{ab}}=X^aZ^b\ket{s}$ give the nine rays of the Hesse SIC \cite{Stacey}. Distinct rays have squared overlap $1/4$. We use normalized Haar measure on $\mathbb{CP}^2$ and define
+Let $X\ket j=\ket{j+1}$ and $Z\ket j=\omega^j\ket j$, with $\omega=e^{2\pi i/3}$ and all labels in $\F$. The Strange state $\ket{s}=(\ket1-\ket2)/\sqrt2$ and its translates $\ket{s_{ab}}=X^aZ^b\ket{s}$ give the nine rays of the Hesse SIC \cite{Stacey}. Distinct rays have squared overlap $1/4$. We summarize the success curve of one universally exact protocol in three ways. Using normalized Haar measure on $\mathbb{CP}^2$, define
 \[
  H=\int p(\psi)\,d\psi,\qquad S=\frac19\sum_{a,b\in\F}p(s_{ab}),
  \qquad M=\min_{a,b\in\F}p(s_{ab}).
 \]
-Uniformity on the nine states describes a source ensemble. The exactness and positive-coverage requirement still extends to every pure nonstabilizer.
+Thus $H$ is the average of the curve over all pure inputs, $S$ is its average over the nine Hesse states, and $M$ is its smallest value on them. Uniformity on the nine states describes a source ensemble. The exactness and positive-coverage requirement still extends to every pure nonstabilizer. A protocol built for one named Strange state, and exact only there, is outside this class and answers a different question; we return to it at the end of this section.
 
-\enlargethispage{1.8\baselineskip}
 \begin{theorem}\label{thm:frontier}
 Every universally exact six-copy protocol satisfies
 \begin{equation}
@@ -63,55 +63,63 @@ The Pareto frontier for $(H,S)$ is the closed line segment with endpoints
 The identical statement holds for $(H,M)$.
 \end{theorem}
 
-A Pareto-optimal pair is one for which an improvement in either coordinate requires a loss in the other. At the largest Haar yield, a circuit can guarantee $1/2$ on the nine Strange rays. Raising this guarantee to $11/18$ costs exactly $16/315$ in Haar success. Section~\ref{sec:protocols} gives the two endpoint protocols.
+A Pareto-optimal pair is one for which an improvement in either coordinate requires a loss in the other. Figure~\ref{fig:line} displays the theorem. The first two inequalities in \eqref{eq:bounds} are the dotted vertical and horizontal lines. The third is the line through $A$ and $B$; it removes the corner marked by the cross, where both separate maxima would be attained together. Section~\ref{sec:protocols} gives a protocol at each endpoint. Running $A$ with probability $\lambda$ and $B$ otherwise gives the pair $\lambda A+(1-\lambda)B$, since every success probability is linear in the coin; this fills the segment. Both endpoint protocols succeed equally often on all nine Hesse states, so $M=S$ along the segment, while $M\le S$ for every protocol. This is why the frontier is unchanged when $S$ is replaced by $M$. In numbers: at the largest Haar yield, a circuit can guarantee $1/2$ on the nine Strange rays. Raising this guarantee to $11/18$ costs exactly $16/315$ in Haar success.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.77\linewidth]{frontier.pdf}
-\caption{Both marked endpoints and all mixtures on the solid segment are attainable. The cross marks the pair of separate maxima. Its exclusion also rules out a pointwise-optimal universal circuit.}\label{fig:line}
+\caption{The Pareto frontier of Theorem~\ref{thm:frontier}. The dotted lines are the separate bounds $H\le2/5$ and $S\le11/18$. The solid segment lies on the line $35H+16S=22$. The protocols $A$ and $B$ of Section~\ref{sec:protocols} attain its endpoints, and classical mixtures of them attain every point between. The cross marks the pair of separate maxima. Its exclusion also rules out a pointwise-optimal universal circuit. The figure is the same with the minimum $M$ over the nine Hesse states on the vertical axis.}\label{fig:line}
 \end{figure}
 
 \begin{corollary}\label{cor:point}
 No universally exact six-copy protocol to $\N$ maximizes success simultaneously at every pure nonstabilizer qutrit.
 \end{corollary}
 \begin{proof}
-A pointwise maximizer would dominate the two endpoint protocols, giving $H\ge 2/5$ and $S\ge 11/18$ in violation of \eqref{eq:bounds}. Equivalently, a circuit dominating $A$ must have its same continuous success curve everywhere, since Haar measure gives positive mass to every open set. The curve of $B$ exceeds it at $\ket{s}$.
+The success curve of a pointwise maximizer would be at least that of each endpoint protocol at every input. Averaging gives $H\ge 2/5$ and $S\ge 11/18$ in violation of \eqref{eq:bounds}. The Haar bound alone also suffices. Let $p_A,p_B$ be the success curves of the endpoint protocols. A curve $p\ge p_A$ with Haar mean at most $2/5$, the mean of $p_A$, must equal $p_A$ everywhere, since success curves are continuous and Haar measure gives positive mass to every open set. But $p_B(s)=11/18$ exceeds $p_A(s)=1/2$.
 \end{proof}
 
-Rizzo and Leone proved a pointwise optimal success curve for the corresponding six-input qubit-to-CCZ task \cite{RL}. The six-copy qutrit threshold, the Haar bound and the protocol at $A$ were established in the preceding qutrit preprint \cite{first}. Here the new ingredients are the Hesse objective, the supporting inequality in \eqref{eq:bounds}, and the protocol at $B$. Prakash's two-copy measurement converts the specified Strange state to Norrell with probability $1/2$ \cite[Appendix A]{Prakash}. Three independent attempts would give $7/8$ on that named input. For generic $f$ the accepted amplitudes depend on $f_0^2$ as well as $f_1f_2$, so that protocol need not output the target. Our universality requirement distinguishes the two tasks. Other qutrit protocols optimize noise suppression \cite{DH}; fixed-input, conditional-fidelity reductions also compare a different objective \cite{Zurel}. One-shot and asymptotic bounds from resource monotones \cite{WWS} address different conversion tasks. Our proof gives an optimum over the stated operational circuits. Statewise optimization for one named Strange input can retain coherences that disappear in both ensemble averages.
+\paragraph{Relation to earlier work.}
+Rizzo and Leone proved a pointwise optimal success curve for the corresponding six-input qubit-to-CCZ task \cite{RL}. The six-copy qutrit threshold, the Haar bound $H\le2/5$ and the protocol at $A$ were established in the preceding qutrit preprint \cite{first}. Here the new ingredients are the Hesse objective, the supporting inequality $35H+16S\le22$ in \eqref{eq:bounds} together with the bound on $S$, and the protocol at $B$.
+
+Results for a known input address a different task. Prakash's two-copy measurement converts the specified Strange state to Norrell with probability $1/2$ \cite[Appendix A]{Prakash}. Three independent attempts would give $7/8$ on that named input. For a generic input $\psi=(\psi_0,\psi_1,\psi_2)$ the accepted amplitudes depend on $\psi_0^2$ as well as $\psi_1\psi_2$, so that protocol need not output the target. Our universality requirement distinguishes the two tasks. Other qutrit protocols optimize noise suppression \cite{DH}; fixed-input, conditional-fidelity reductions also compare a different objective \cite{Zurel}. One-shot and asymptotic bounds from resource monotones \cite{WWS} address different conversion tasks. Our proof gives an optimum over the stated operational circuits, for the ensemble quantities $H$, $S$ and $M$. It does not determine the largest value of $p(s)$ at one named Strange input among universally exact protocols: statewise optimization for one named Strange input can retain coherences that disappear in both ensemble averages.
+
+\paragraph{Outline of the proof.}
+Section~\ref{sec:modes} computes the two input ensembles after a measurement of the collective Paulis $X^{\otimes6}$ and $Z^{\otimes6}$: in each nontrivial outcome sector both are supported on three explicit columns $u,v,w$ in a four-qutrit space. Section~\ref{sec:reduction} is the analytic core. It shows that this measurement may be assumed without changing $H$ or $S$, and that every successful history of an arbitrary allowed circuit, with any ancillas and feedforward, then contains exactly three informative logical Pauli measurements. An upper bound thus becomes a maximum over a finite set of measurement trees. Section~\ref{sec:bound} evaluates that maximum exhaustively for three weightings, which gives \eqref{eq:bounds}. Section~\ref{sec:protocols} exhibits the two protocols and completes the proof.
 
 \section{The two success functionals within a sector}\label{sec:modes}
-The commuting Paulis $X^{\otimes6}$ and $Z^{\otimes6}$ have joint projectors $P_{pq}$ with eigenvalues $(\omega^p,\omega^q)$. To calculate with $P_{pq}$ for $(p,q)\ne(0,0)$, set $F_{yx}=\omega^{xy}/\sqrt3$ and $D\ket x=\omega^{x^2}\ket x$. For $q=0$ take $C=I$, $k=p$. For $q\ne 0$ take $C=FD^{-p/q}$ and $k=-q$. Conjugating the Weyls gives $C^{\otimes 6}P_{pq}(C^{\otimes6})^\dagger=P_{k0}$. Indeed, for $C=FD^u$, $C^\dagger ZC=XZ^u$ up to a cube-root phase and $C^\dagger XC=Z^{-1}$. Both $F$ and $D$ fix the Strange ray, so this rotation leaves its density operator invariant. It preserves Haar measure as well.
+By Section~\ref{sec:reduction} we may assume that the protocol first measures the commuting Paulis $X^{\otimes6}$ and $Z^{\otimes6}$. This section describes both input ensembles after that measurement. The joint projectors $P_{pq}$ have eigenvalues $(\omega^p,\omega^q)$. To calculate with $P_{pq}$ for $(p,q)\ne(0,0)$, set $F_{yx}=\omega^{xy}/\sqrt3$ and $D\ket x=\omega^{x^2}\ket x$. For $q=0$ take $C=I$, $k=p$. For $q\ne 0$ take $C=FD^{-p/q}$ and $k=-q$. Conjugating the Weyls gives $C^{\otimes 6}P_{pq}(C^{\otimes6})^\dagger=P_{k0}$. Indeed, for $C=FD^u$, $C^\dagger ZC=XZ^u$ up to a cube-root phase and $C^\dagger XC=Z^{-1}$. Both $F$ and $D$ fix the Strange ray, so this rotation leaves its density operator invariant. It preserves Haar measure as well. Every nontrivial sector is thereby brought to a canonical sector $P_{k0}$ with frequency $k\in\{1,2\}$.
 
 In the canonical sector write $f=C\psi$. Each computational word with label sum zero is a common translate of one representative
 \[
  x(a,b,c,d)=(0,a,b,c,d,-a-b-c-d).
 \]
-Separating the sum register and the common shift uses a linear Clifford transformation. The joint measurement fixes both ancillary registers, one in a Fourier basis. The remaining four logical qutrits have unnormalized amplitude
+A linear Clifford transformation of the six label registers separates the label sum, the common shift $t$ and the four labels $(a,b,c,d)$. In the canonical sector the measurement of $Z^{\otimes6}$ fixes the label sum to zero and the measurement of $X^{\otimes6}$ fixes the shift register in a Fourier state determined by $k$. The joint measurement thus fixes both ancillary registers, one in a Fourier basis. The remaining four logical qutrits have unnormalized amplitude
 \begin{equation}
  A_k(x;f)=3^{-1/2}\sum_{t\in\F}\omega^{kt}\prod_{\ell=1}^6 f_{x_\ell+t}.
  \label{eq:amp}
 \end{equation}
-The word multiplicities are permutations of $600$, $330$, $411$, or $222$, as follows from the length and its label sum modulo three. Put
+Count how often each of the labels $0,1,2$ occurs in a word. The word multiplicities are permutations of $600$, $330$, $411$, or $222$, as follows from the length and its label sum modulo three. Put
 \[
  V_k(f)=\sum_{t\in\F}\omega^{kt} f_{t+1}^3 f_{t-1}^3,\qquad
  W_k(f)=f_0f_1f_2\sum_{t\in\F}\omega^{kt} f_t^3 .
 \]
 Type $222$ has zero amplitude. A type $330$ word missing label $m$ has amplitude $\omega^{-km}V_k/\sqrt3$ and a type $411$ word repeating label $m$ four times has amplitude $\omega^{-km}W_k/\sqrt3$. Type $600$ is supported only at the zero representative.
 
-Write $u$ for that single basis vector and $v,w$ for the two columns of phases $\omega^{-km}$ on their respective types, extended by zero elsewhere. The three columns have disjoint support, with squared norms $1,20,30$. For instance, summing the permutations of a fixed population pattern over its three label choices, then dividing by the three common shifts, gives $20$ or $30$. As $f$ varies, the three scalar polynomials multiplying the columns are linearly independent because their monomials have distinct population types. Input powers span $\mathcal S=\Sym^6(\C^3)$, so the columns span $P_{k0}\mathcal S$. This gives the unconditional Haar operator on the decoded sector,
+Write $u$ for that single basis vector of the four-qutrit space and $v,w$ for the two columns of phases $\omega^{-km}$ on their respective types, extended by zero elsewhere. The three columns have disjoint support, with squared norms $1,20,30$. For instance, summing the permutations of a fixed population pattern over its three label choices, then dividing by the three common shifts, gives $20$ or $30$. As $f$ varies, the three scalar polynomials multiplying the columns are linearly independent because their monomials have distinct population types. Input powers span $\mathcal S=\Sym^6(\C^3)$, so the columns span $P_{k0}\mathcal S$. This gives the unconditional Haar operator on the decoded sector,
 \begin{equation}
  R_H=\frac1{28}\left(uu^\dagger+\frac{vv^\dagger}{20}+\frac{ww^\dagger}{30}\right),
  \label{eq:haar}
 \end{equation}
 by the Haar identity $\int\rho_\psi^{\otimes6}d\psi=\Pi_{\mathcal S}/28$. The dimension is $\binom{8}{2}=28$.
 
-On $\ket{s}$, $W_k=0$ and $|V_k|^2=1/64$. The projected vector can also have a component on $u$. Every exact accepted branch annihilates $u$, since it represents a stabilizer state. Thus, for evaluating accepted branches, the Strange input has effective sector weight $vv^\dagger/192$. Each Weyl translate changes the projected input only by a scalar phase within each fixed sector. This formula gives the same contribution for all nine translates whenever the collective outcomes have been read.
+On $\ket{s}$, $W_k=0$ and $|V_k|^2=1/64$. The projected vector can also have a component on $u$. Every exact accepted branch annihilates $u$, since it represents a stabilizer state (Section~\ref{sec:reduction}). Thus, for evaluating accepted branches, the Strange input has effective sector weight $vv^\dagger/192$. Each Weyl translate changes the projected input only by a scalar phase within each fixed sector. This formula gives the same contribution for all nine translates whenever the collective outcomes have been read. In summary, within one canonical sector a branch map $K$ contributes to $H$ through $\|Kv\|^2/20+\|Kw\|^2/30$ and to $S$ through $\|Kv\|^2$ alone.
 
 \input{reduction}
 
 \section{An exhaustive support-function calculation}\label{sec:bound}
-Fix a nonzero collective sector in the frame $k=1$. Complex conjugation relates the two frequencies. The Haar and Hesse ensembles in the other sectors have the same canonical weights. Consider a three-level tree of logical Pauli measurements supplied by Section~\ref{sec:reduction}. Write $K_\ell$ for its normalized branch map at leaf $\ell$, including the physical projection probabilities. An accepted leaf must kill $u$, and $K_\ell v,K_\ell w$ must belong to one common Clifford image of the target ray. Either vector can vanish. These are conditions on both columns even for an objective that assigns weight only to $v$. Conversely such a leaf has a fixed output Clifford correction valid for all inputs, because $u,v,w$ span the promised sector. The all-zero leaf contributes zero.
+Section~\ref{sec:reduction} leaves a finite problem: in one canonical sector, maximize a nonnegative combination of the weights on $v$ and $w$ over all adaptive three-level trees of logical Pauli measurements with an exact acceptance test at every leaf. This section writes that maximum as a recurrence and reports its exhaustive evaluation. The maximization runs over every direction at every node. No tree is selected or sampled.
+
+By the parity equivalence in Section~\ref{sec:reduction}, it suffices to work in the frame $k=1$. The Haar and Hesse ensembles in the other sectors have the same canonical weights. Consider a three-level tree of logical Pauli measurements supplied by Section~\ref{sec:reduction}. Write $K_\ell$ for its normalized branch map at leaf $\ell$, including the physical projection probabilities. An accepted leaf must kill $u$, and $K_\ell v,K_\ell w$ must belong to one common Clifford image of the target ray. Either vector can vanish. These are conditions on both columns even for an objective that assigns weight only to $v$. Conversely such a leaf has a fixed output Clifford correction valid for all inputs, because $u,v,w$ span the promised sector. The all-zero leaf contributes zero.
 
 There are 36 candidate rays. Nine have support two and relative phase in $\{1,\omega,\omega^2\}$. The other 27 are permutations of $(-2,1,1)$ with arbitrary relative cube-root phases. To see this, the single-qutrit Clifford group is generated by $F$, affine basis permutations and quadratic diagonal phases. Its symplectic action on Pauli directions gives either a monomial Clifford or a product $M_1 F M_2$ with both $M_i$ monomial (the two triangular double cosets of $\mathrm{SL}(2,3)$). Monomial operations give the nine two-supported images of $\N$. Fourier transforming one produces one entry of twice the magnitude of the others, with their relative phases as specified. An affine permutation and a diagonal quadratic supply all the remaining choices. The orbit can also be generated by finite group closure.
 
@@ -120,7 +128,7 @@ For a fixed tree in this sector, let
  I_v=27\sum_{\ell\ \mathrm{accepted}}\|K_\ell v\|^2,\qquad
  I_w=27\sum_{\ell\ \mathrm{accepted}}\|K_\ell w\|^2 .
 \]
-These are integer scores for deterministic logical trees. For an objective with nonnegative integer weights $\alpha,\beta$ it suffices to compute the maximum of $\alpha I_v+\beta I_w$. Dropping positive coverage when taking an upper bound enlarges the available set of trees. Each endpoint construction will be checked for coverage separately.
+These are integer scores for deterministic logical trees. For an objective with nonnegative integer weights $\alpha,\beta$ it suffices to compute the maximum of $\alpha I_v+\beta I_w$. By \eqref{eq:haar} and the Strange weight of Section~\ref{sec:modes}, the weights $(\alpha,\beta)=(3,2)$ correspond to $H$, $(1,0)$ to $S$ and $(7,2)$ to $35H+16S$; the exact constants are in \eqref{eq:physical}. Dropping positive coverage when taking an upper bound enlarges the available set of trees. Each endpoint construction will be checked for coverage separately.
 
 \paragraph{Recurrence.}
 A node with $n$ logical qutrits stores three columns $B=(u',v',w')$, beginning with $B=(u,v,w)$ at $n=4$. Write one direction as $X^r Z^s$, $r,s\in\F^n$, identifying the two nonzero multiples up to outcome relabeling. For a diagonal direction ($r=0$), outcome $j$ restricts the rows to $s\cdot x=j$ and removes one pivot coordinate. For $r\ne0$, choose a nonzero coordinate of $r$ as pivot and rescale the direction to make that entry one. For each transversal $b$ with that coordinate zero, store
@@ -135,7 +143,7 @@ Set $T_1(B)=\alpha\|v'\|^2+\beta\|w'\|^2$ on a compatible leaf and zero elsewher
  T_n(B)=\max_{[r,s]}c(r)\sum_{j=0}^2 T_{n-1}(B_j),
  \qquad c(0)=3,\quad c(r)=1\quad(r\ne0).
 \]
-Each child can choose its own maximizing continuation. A leaf with $f$ nondiagonal measurements has stored columns amplified by $3^{f/2}$. Its other $3-f$ measurements supply the factor $3^{3-f}$ in the recurrence, giving $27$ times the physical squared norm. Thus $T_4$ has exactly the normalization stated for $I_v,I_w$. All entries are Eisenstein integers; for $a+b\omega$ the squared norm is $a^2-ab+b^2$.
+Each child can choose its own maximizing continuation. A leaf with $\nu$ nondiagonal measurements has stored columns amplified by $3^{\nu/2}$. Its other $3-\nu$ measurements supply the factor $3^{3-\nu}$ in the recurrence, giving $27$ times the physical squared norm. Thus $T_4$ has exactly the normalization stated for $I_v,I_w$. All entries are Eisenstein integers; for $a+b\omega$ the squared norm is $a^2-ab+b^2$.
 
 \paragraph{Certificate.}
 There are $(3^{2n}-1)/2$ directions at each $n$, giving 3,280, 364 and 40 at the three levels. Each first-direction score includes maximization over all its descendants. Two programs evaluate the same Bellman recurrence on the decoded columns, using different coordinates, phases and tests for membership in the target orbit. Both test the two columns even when $\beta=0$. One program adapts the earlier technical reviewer's verifier for \cite{first} to the present leaf weights. The programs agree on all 9,840 scores underlying Table~\ref{tab:supports}. For this paper's review, a third program used stabilizer-group projections and reproduced all three scores on 74 of the 3,280 first directions (all 40 diagonal and 34 nondiagonal).
@@ -221,16 +229,16 @@ $B$ &16 & $11/252$ & $11/144$ & $(396,396)$\\
 It suffices to consider the two $q=0$ sectors, for which $f=\psi$. With exactly two nonzero components, $V_k$ contains exactly one nonzero term. With three nonzero components, simultaneous vanishing of $W_1,W_2$ would make $(f_0^3,f_1^3,f_2^3)$ constant by Fourier inversion. Such a normalized vector is proportional to $(1,\omega^a,\omega^b)$, a stabilizer state because a diagonal quadratic realizes any such phase pattern on the uniform superposition. A single supported component is already a stabilizer state. The pure-$V_k$ and pure-$W_k$ accepted branches therefore imply positive success everywhere required for both circuits.
 
 \paragraph{Attainment and the worst case.}
-Multiplying Table~\ref{tab:circuits} by eight gives \eqref{eq:ends}. Both circuits read the collective sectors, so their success is constant on the nine Weyl translates of $\ket s$. A fixed classical coin choosing between $A$ and $B$ attains each pair on the segment with $M=S$. For any circuit $M\le S$. The same three inequalities thus bound $(H,M)$. For either objective pair a point below the segment at an intermediate $H$ is dominated by the point at that $H$ on the segment; points with smaller $H$ than $B$ are dominated by $B$. No point on the segment can be strictly improved in one coordinate while maintaining the other. This completes the proof of Theorem~\ref{thm:frontier}.
+Multiplying Table~\ref{tab:circuits} by eight gives \eqref{eq:ends}, so $A$ and $B$ attain the endpoints. A fixed classical coin choosing $A$ with probability $\lambda$ and $B$ otherwise is again an allowed universally exact protocol. Its success curve is $\lambda p_A+(1-\lambda)p_B$, so it attains the pair $\lambda A+(1-\lambda)B$. Both circuits read the collective sectors, so their success is constant on the nine Weyl translates of $\ket s$. The coin therefore attains each pair on the segment with $M=S$. For any circuit $M\le S$. The same three inequalities thus bound $(H,M)$. It remains to identify the frontier. For either objective pair a point below the segment at an intermediate $H$ is dominated by the point at that $H$ on the segment; points with smaller $H$ than $B$ are dominated by $B$. No point on the segment can be strictly improved in one coordinate while maintaining the other, since the improved pair would violate the third inequality in \eqref{eq:bounds}. This completes the proof of Theorem~\ref{thm:frontier}.
 
 
 \section{Scope and reproducibility}
-For an unknown source promised to emit a Strange state drawn from the nine-ray alphabet, $11/18$ is the best uniform-prior success within the universally exact class. It is also the largest success probability one can guarantee for every member of that alphabet. Protocols that exploit an input promise by being exact only on those nine states pose a different optimization problem. Another open question is the best success of a universally exact circuit on a \emph{single} named Strange ray. Its input density operator can retain between-sector coherences.
+For an unknown source promised to emit a Strange state drawn from the nine-ray alphabet, $11/18$ is the best uniform-prior success within the universally exact class. It is also the largest success probability one can guarantee for every member of that alphabet. Protocols that exploit an input promise by being exact only on those nine states pose a different optimization problem. The present tradeoff theorem does not determine the optimal success probability of a universally exact circuit on a \emph{single} named Strange ray. Its input density operator can retain between-sector coherences.
 
 The verification supplement contains the direct endpoint calculation, the two integer implementations of the support-function recurrence, and instructions to reproduce the tables. The source and verification data are archived in the \href{https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v1.0.0}{version 1.0.0 release}. The computer-assisted part consists of a finite enumeration on at most four logical qutrits. The justification that this enumeration bounds a physical circuit with arbitrary stabilizer ancillas and feedforward is the analytic argument in Section~\ref{sec:reduction}.
 
 \paragraph{Research direction and use of AI.}
-Dr Richard Clarke directed the research, selected this question and requested an adversarial examination of the reduction. He is the correspondence contact. OpenAI Codex developed the tradeoff argument, constructed the new protocol, prepared the manuscript and adapted and ran the verification code. Anthropic Claude Opus 5.5 wrote one of the original verifiers for \cite{first}. In its technical review of this paper it audited the reduction, reran both supplied programs, wrote the sampled search described in Section~\ref{sec:bound} and simulated both endpoint circuits in the full six-qutrit space.
+Dr Richard Clarke directed the research, selected this question and requested an adversarial examination of the reduction. He is the correspondence contact. OpenAI Codex developed the tradeoff argument, constructed the new protocol, wrote the manuscript and adapted and ran the verification code. Anthropic Claude Opus 5.5 wrote one of the original verifiers for \cite{first}. In its technical review of this paper it audited the reduction, reran both supplied programs, wrote the sampled search described in Section~\ref{sec:bound} and simulated both endpoint circuits in the full six-qutrit space. Claude Fable 5.2 revised the exposition for version 2.
 
 \begin{thebibliography}{9}
 \bibitem{first} \emph{Optimal copy number and Haar yield for exact qutrit magic concentration}, alphaXiv (2026), version~1. \href{https://www.alphaxiv.org/abs/2611.six-copy-qutrit-magic-concentration}{Preprint}; \href{https://github.com/richardcharlesclarke/six-copy-qutrit-concentration/releases/tag/v1.0.0}{archived code and technical review}.
