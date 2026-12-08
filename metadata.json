@@ -2,13 +2,13 @@
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
   "name": "A sharp Haar–Hesse tradeoff for universal six-copy qutrit magic concentration",
-  "description": "For exact universal six-copy qutrit magic concentration, the Pareto frontier for Haar success H and mean success S on the nine Hesse Strange states joins (2/5, 1/2) and (22/63, 11/18) with 35H + 16S = 22. The same frontier holds for minimum success over the nine states. No single protocol maximizes success on every pure nonstabilizer input.",
+  "description": "For exact universal six-copy qutrit magic concentration, the Pareto frontier for Haar success H and mean success S on the nine Hesse Strange states joins (2/5, 1/2) and (22/63, 11/18) with 35H + 16S = 22. The same frontier holds for minimum success over the nine states. No single protocol maximizes success on every pure nonstabilizer input. Every universally exact protocol has equal success on all nine Hesse Strange states, so the optimum at a single named Strange state is also 11/18.",
   "inLanguage": "en",
   "datePublished": "2026-11-26",
-  "dateModified": "2026-12-01",
-  "version": "2.0.0",
-  "bookEdition": "Version 2 (alphaXiv v2, 1 December 2026)",
-  "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v2.0.0",
+  "dateModified": "2026-12-08",
+  "version": "3.0.0",
+  "bookEdition": "Version 3 (8 December 2026)",
+  "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v3.0.0",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "about": "Quantum information and exact qutrit magic concentration",
   "keywords": [
@@ -44,23 +44,31 @@
         "@type": "Organization",
         "name": "Anthropic Claude Fable 5.2"
       }
+    },
+    {
+      "@type": "Role",
+      "roleName": "Adversarial review, independent re-implementation of the single-Strange certificate, and Section 6 of version 3",
+      "contributor": {
+        "@type": "Organization",
+        "name": "Anthropic Claude"
+      }
     }
   ],
   "encoding": [
     {
       "@type": "MediaObject",
       "encodingFormat": "application/pdf",
-      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/v2.0.0/manuscript/qutrit-tradeoff.pdf"
+      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/v3.0.0/manuscript/qutrit-tradeoff.pdf"
     },
     {
       "@type": "MediaObject",
       "encodingFormat": "application/x-tex",
-      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/v2.0.0/manuscript/qutrit-tradeoff.tex"
+      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/v3.0.0/manuscript/qutrit-tradeoff.tex"
     },
     {
       "@type": "MediaObject",
       "encodingFormat": "application/x-tex",
-      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/v2.0.0/manuscript/reduction.tex"
+      "contentUrl": "https://raw.githubusercontent.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/v3.0.0/manuscript/reduction.tex"
     }
   ],
   "hasPart": [
@@ -68,35 +76,35 @@
       "@type": "SoftwareSourceCode",
       "name": "Exhaustive integer search over first measurement directions",
       "programmingLanguage": "C++17",
-      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v2.0.0/verification/column_search.cpp"
+      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v3.0.0/verification/column_search.cpp"
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "Second implementation of the decoded-column recursion",
       "programmingLanguage": "C++17",
-      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v2.0.0/verification/projector_search.cpp"
+      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v3.0.0/verification/projector_search.cpp"
     },
     {
       "@type": "SoftwareSourceCode",
       "name": "Exact checks of both endpoint circuits",
       "programmingLanguage": "Python",
-      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v2.0.0/verification/endpoints.py"
+      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v3.0.0/verification/endpoints.py"
     },
     {
       "@type": "Dataset",
       "name": "Scores for 3280 first measurements across three objectives",
       "encodingFormat": "text/tab-separated-values",
-      "url": "https://raw.githubusercontent.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/v2.0.0/verification/root-scores.tsv"
+      "url": "https://raw.githubusercontent.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/v3.0.0/verification/root-scores.tsv"
     },
     {
       "@type": "CreativeWork",
       "name": "Research direction, AI use and technical review",
-      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v2.0.0/process/RESEARCH-PATH.md"
+      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v3.0.0/process/RESEARCH-PATH.md"
     },
     {
       "@type": "CreativeWork",
       "name": "Selected human research prompts",
-      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v2.0.0/process/USER-PROMPTS.md"
+      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v3.0.0/process/USER-PROMPTS.md"
     }
   ],
   "citation": "https://www.alphaxiv.org/abs/2611.six-copy-qutrit-magic-concentration",
@@ -104,7 +112,7 @@
     "@type": "Review",
     "name": "Technical model review of the Haar–Hesse qutrit tradeoff",
     "reviewBody": "Claude Opus 5.5 examined the operational reduction and reported soundness within the stated model. It reproduced both endpoints, reran both full searches, and matched 74 of the 3280 first directions with a newly written search of different structure.",
-    "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v2.0.0/process/RESEARCH-PATH.md"
+    "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v3.0.0/process/RESEARCH-PATH.md"
   },
   "sameAs": "https://www.alphaxiv.org/abs/2611.qutrit-haar-hesse-tradeoff",
   "identifier": "alphaXiv:2611.qutrit-haar-hesse-tradeoff"

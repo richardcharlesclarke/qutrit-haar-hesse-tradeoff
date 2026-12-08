@@ -1,0 +1,67 @@
+\section{A single named Strange input}\label{sec:named}
+Theorem~\ref{thm:frontier} bounds the average $S$ over the nine Hesse states. A protocol could in principle trade success on some of them for more on one. Lemma~\ref{lem:simultaneous-twirl} gives no information about that, because the collective dephasing replaces the success at one input by its orbit average. This section shows that the trade is impossible.
+
+\begin{theorem}\label{thm:named}
+Under the operational assumptions of Section~\ref{sec:intro} and Lemma~\ref{lem:full-tree}, every universally exact six-copy protocol satisfies $p(s_{ab})=S$ for all $a,b\in\F$. Consequently the largest success probability at the single input $\ket s$ is $11/18$, attained by the protocol $B$.
+\end{theorem}
+
+The proof has an analytic part, which reduces the claim to an inequality for each exact branch, and a finite part, which checks that inequality for every stabilizer code that could support such a branch. Unlike Sections~\ref{sec:reduction} and \ref{sec:bound}, the argument works on the full six-qutrit space and uses no collective measurement and no maximization over trees.
+
+\paragraph{Branches on the full space.}
+Refine an arbitrary allowed protocol exactly as in the proof of Lemma~\ref{lem:full-tree}: mixed ancillas become pure stabilizer preparations, classical randomness and discarded registers are resolved, and every register except the output is read at termination. The invariant of that proof applies on $\mathcal H_6=(\C^3)^{\otimes6}$, starting from $m=6$ rather than from the decoded sector. Hence each refined accepted history has a Kraus operator $K$ with $K^\dagger K=cP$, where $c>0$ and $P$ ($=R_h^\dagger R_h$, a product of Pauli eigenprojections pulled back through Clifford decoders) is the projector of a stabilizer code with $3^m$ logical dimensions, $m\le1$. A branch with $m=0$ has a stabilizer output and contributes nothing, as in Section~\ref{sec:reduction}. A branch with $m=1$ has $K/\sqrt c$ equal to a Clifford decoder on the code. Its stabilizer group is described by a five-dimensional isotropic subspace $L\subset\F^{12}$ and a character $\lambda$ of $L$. With the centered Weyls $D_{x,z}\ket j=\omega^{2xz+zj}\ket{j+x}$ and $D_g=\bigotimes_iD_{g_i}$, which multiply without phase corrections on isotropic subspaces,
+\[
+ P=P_{L,\lambda}=3^{-5}\sum_{g\in L}\omega^{-\lambda(g)}D_g .
+\]
+The argument of the paragraph on symmetric support in Section~\ref{sec:reduction} shows that $P$ must have three properties: it annihilates the twelve sixth powers of single-qutrit stabilizer states, $P\mathcal S$ has dimension at most one, and its decoder sends $P\mathcal S$ into a Clifford image of the target ray. We call such a code \emph{productive and exact}. Write $p_P(t)=\langle t^{\otimes6}|P|t^{\otimes6}\rangle$. Then every universally exact protocol has
+\begin{equation}
+ p(\psi)=\sum_h w_h\,p_{P_h}(\psi),\qquad w_h\ge0,
+ \label{eq:branch-sum}
+\end{equation}
+a countable sum or an integral over random seeds, taken over productive exact codes.
+
+\begin{proposition}\label{prop:named-leaf}
+Every productive exact code satisfies $9\,p_P(s)\le\sum_{a,b\in\F}p_P(s_{ab})$.
+\end{proposition}
+
+\begin{proof}[Proof of Theorem~\ref{thm:named} from Proposition~\ref{prop:named-leaf}]
+By linearity of \eqref{eq:branch-sum}, every universally exact protocol satisfies $p(s)\le S$. Precomposing a protocol with the Pauli $U_{ab}=(X^aZ^b)^{\otimes6}$ gives an allowed protocol with success curve $\psi\mapsto p(X^aZ^b\psi)$. It is universally exact, since $X^aZ^b$ preserves the set of pure nonstabilizer states, and it has the same $S$. Applying the inequality to it gives $p(s_{ab})\le S$ for each $(a,b)$. The nine numbers have mean $S$, so all equal $S$. Theorem~\ref{thm:frontier} gives $S\le 11/18$, and eight times the Strange contribution of $B$ in Table~\ref{tab:circuits} gives $p_B(s)=11/18$.
+\end{proof}
+
+In particular $M=S$ for every universally exact protocol, so the last sentence of Theorem~\ref{thm:frontier}, for $(H,M)$, also follows directly.
+
+\paragraph{Checks forced by the stabilizer powers.}
+Let $d$ be one of the four projective Pauli directions $X$, $Z$, $XZ$, $XZ^{-1}$ of one qutrit, written as vectors $(1,0),(0,1),(1,1),(1,2)$ of $\F^2$. For $u\in\F^6$ write $u\otimes d=(u_1d,\ldots,u_6d)\in\F^{12}$, $\sigma(u)=\sum_iu_i$, and $H_d=\{u:u\otimes d\in L\}$. Let $e$ be the eigenstate of $D_d$ with eigenvalue $\omega^j$. A one-qutrit Weyl outside the powers of $D_d$ has zero expectation on $e$, so only the terms of $P$ with $g=u\otimes d$ survive, and
+\[
+ \langle e^{\otimes6}|P|e^{\otimes6}\rangle
+ =3^{-5}\sum_{u\in H_d}\omega^{\,j\sigma(u)-\lambda(u\otimes d)} .
+\]
+This vanishes exactly when the linear function $u\mapsto\lambda(u\otimes d)-j\sigma(u)$ is not identically zero on $H_d$. All three eigenstates of $D_d$ are stabilizer states, so this must hold for every $j$. A functional on $H_d$ that vanishes on the kernel of $\sigma|_{H_d}$ is a multiple $j\sigma$, so the condition says that $\lambda$ is nonzero somewhere on that kernel. Therefore each direction $d$ supplies a nonzero \emph{balanced} vector $u_d$, with $\sigma(u_d)=0$, $u_d\otimes d\in L$ and $\lambda(u_d\otimes d)\ne0$. Distinct directions have nonzero symplectic product, so the four checks $u_d\otimes d$ commute only if the vectors $u_d$ are pairwise orthogonal over $\F$.
+
+\paragraph{A finite cover of all candidate codes.}
+There are $121$ balanced vectors up to scalar multiples. Ordered quadruples of these $121$ projective vectors, pairwise orthogonal and one for each direction, number $535{,}891$. Permuting the six copies fixes every input $t^{\otimes6}$, and rescaling a $u_d$ by $-1$, the only nontrivial scalar of $\F$, changes neither $B$ nor the condition $\lambda(u_d\otimes d)\ne0$. Up to these operations there are $1{,}976$ classes, and it suffices to examine one representative of each. Let $B\subseteq L$ be the span of the four checks. If $B$ has rank two, the four checks are the four lines of one plane, and every character vanishes on one of them; three classes are excluded this way. The other classes have rank three ($84$ classes) or four ($1{,}889$). For each, $L$ is obtained by adjoining an isotropic plane ($3{,}640$ choices) or line ($40$ choices) in $B^\perp/B$, and $\lambda$ ranges over all characters of $L$ that are nonzero on the four checks. Every productive exact code therefore occurs among these finitely many pairs $(L,\lambda)$, possibly more than once, after a permutation of the six copies that changes none of the values $p_P(s_{ab})$.
+
+If $L$ commutes with both $X^{\otimes6}$ and $Z^{\otimes6}$, then $U_{ab}PU_{ab}^\dagger=P$ and the nine values $p_P(s_{ab})$ coincide, so Proposition~\ref{prop:named-leaf} holds with equality. Every other pair is examined directly.
+
+\paragraph{Exact exclusion.}
+Put $T=(\ket1-\ket2)^{\otimes6}$. The number $A_\lambda=243\,\langle T|P_{L,\lambda}|T\rangle$ is a sum of products of one-site expectations, each equal to $2$ for the identity and $-1$ otherwise, weighted by cube roots of unity. It is therefore a real Eisenstein integer, hence an integer, between $0$ and $64\cdot243=15{,}552$. Displacing the input shifts $\lambda$ by its commutator with the collective Weyl, so the nine values $p_P(s_{ab})$ are known exactly as integers over $15{,}552$. For each pair with $9A_\lambda$ above the sum of its nine translates, the program applies two necessary conditions for a productive exact code.
+\begin{enumerate}
+\item \emph{One output ray.} For two fixed vectors $y$ with Eisenstein-integer entries, the Gram determinant of $PT$ and $Py^{\otimes6}$ must vanish, because $P\mathcal S$ has dimension at most one.
+\item \emph{A Norrell output.} Every nonidentity Weyl has expectation of modulus $1/2$ on $\N$, and Clifford maps permute Weyls up to phase. For one logical Weyl $D_t$ with $t\in L^\perp\setminus L$ and $M_\lambda=243\,\langle T|P_{L,\lambda}D_t|T\rangle$, an exact branch must satisfy $4|M_\lambda|^2=A_\lambda^2$.
+\end{enumerate}
+All quantities lie in $\mathbb Z[\omega]$. The program evaluates them modulo the prime $65{,}521$, where $\omega$ maps to a root of $z^2+z+1$ and complex conjugation to $\omega\mapsto\omega^2$. A nonzero residue proves that a condition fails. Since $0\le A_\lambda\le15{,}552<65{,}521$, the residues of the $A_\lambda$ are their true values, so the above-mean comparison is exact. Table~\ref{tab:named} records the counts. No pair passes both conditions, which proves Proposition~\ref{prop:named-leaf} and therefore Theorem~\ref{thm:named}.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Rank of $B$ & Codes $L$ & Not commuting & Above mean & After Gram & After Norrell\\
+\midrule
+3 & 305{,}760 & 218{,}592 & 2{,}190{,}960 & 189{,}648 & 0\\
+4 & 75{,}560 & 48{,}060 & 728{,}584 & 31{,}536 & 0\\
+\bottomrule
+\end{tabular}
+\caption{The finite certificate for Proposition~\ref{prop:named-leaf}. Codes are counted with repetition. ``Not commuting'' counts codes $L$ that do not commute with the whole collective Weyl group. The last three columns count pairs $(L,\lambda)$.}\label{tab:named}
+\end{table}
+
+\paragraph{Checks on the certificate.}
+Neither condition is vacuous. Without the Norrell test, $221{,}184$ above-mean pairs remain; a dense check of a sample of $222$ found exact branches with $\dim P\mathcal S=1$ that herald a stabilizer state. Without the Gram tests, $405{,}638$ remain; a sample of $400$ all have $\dim P\mathcal S\ge2$. Conversely, if the strict inequality is relaxed and commuting codes are not skipped, $84{,}240$ exact branches at the mean pass both tests, among them $126$ copies, up to permutation of the six copies, of an accepted record of circuit $A$. For the technical review, a separate floating-point program re-enumerated the completions from the same starting classes, with its own Weyl tables and random probe vectors in place of the fixed ones. It reproduced the last three columns of Table~\ref{tab:named}, seed by seed, for all $1{,}973$ starting classes. Like Theorem~\ref{thm:frontier}, Theorem~\ref{thm:named} depends on the two operational assumptions of Lemma~\ref{lem:full-tree}.

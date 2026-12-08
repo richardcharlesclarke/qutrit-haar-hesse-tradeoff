@@ -1,0 +1,18 @@
+535891 tuples in 1976 classes
+seed rank and compatibility: {(2, False): 3, (3, True): 84, (4, True): 1889}
+Published positive control: exact Norrell record A/001, named probability 162/15552 = 1/96.
+rank 3 seeds 84 extensions 305760 noncommuting 218592 above_orbit_mean 2190960 after_gram_tests 189648 after_norrell_test 0
+rank 4 seeds 1889 extensions 75560 noncommuting 48060 above_orbit_mean 728584 after_gram_tests 31536 after_norrell_test 0
+at_mean: Published positive control: exact Norrell record A/001, named probability 162/15552 = 1/96.
+at_mean: candidate 309654 407242 337356 407208 481140 ; 17 54 486
+at_mean: candidate 309654 407242 337356 407208 481140 ; 22 54 486
+at_mean: candidate 309654 407242 337356 407208 481140 ; 46 54 486
+at_mean: candidate 309654 407242 337356 407208 481140 ; 65 54 486
+at_mean: candidate 525609 364 527067 8019 21141 ; 49 162 1458
+at_mean: candidate 525609 364 527067 8019 21141 ; 52 162 1458
+at_mean: candidate 525609 364 527067 8019 21141 ; 68 162 1458
+at_mean: candidate 525609 364 527067 8019 21141 ; 71 162 1458
+at_mean: rank 3 seeds 84 extensions 305760 noncommuting 305760 above_orbit_mean 8489328 after_gram_tests 559152 after_norrell_test 63648
+at_mean: rank 4 seeds 1889 extensions 75560 noncommuting 75560 above_orbit_mean 2611176 after_gram_tests 366720 after_norrell_test 20592
+at_mean: 54,486 80880
+at_mean: 162,1458 3360
