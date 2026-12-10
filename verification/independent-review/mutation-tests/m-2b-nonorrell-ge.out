@@ -1,0 +1,32 @@
+== 2b-nonorrell-ge: flags [ge nonorrell]
+p=65521 omega->16673 omega^2->48847
+  PC gram probe 1 det==0: 1
+  PC gram probe 2 det==0: 1
+  PC val 162
+  PC moment t=5 ok: 1
+  PC moment t=90396 ok: 1
+  PC moment t=90401 ok: 1
+  PC moment t=174236 ok: 1
+  PC distinct S6 images of A/001: 90
+positive control passes: 1
+candidate 9477 13 137916 39393 177147 ; 121 243 486
+candidate 9477 13 137916 39393 177147 ; 125 243 486
+candidate 9477 13 137916 39393 177147 ; 157 243 486
+candidate 9477 13 374382 295758 59103 ; 31 81 486
+candidate 9477 13 374382 295758 59103 ; 32 81 486
+candidate 9477 13 374382 295758 59103 ; 34 81 486
+rank 3 seeds 84 extensions 305760 fullcollcommuting 87168 inspected 218592 passfilter 5339712 (of which at_mean 3148752) killed_gram1 5073576 killed_gram2 24 after_gram 266112 after_norrell 266112 (at_mean 76464)
+rank 4 seeds 1889 extensions 75560 fullcollcommuting 27500 inspected 48060 passfilter 1357528 (of which at_mean 628944) killed_gram1 1302654 killed_gram2 10 after_gram 54864 after_norrell 54864 (at_mean 23328)
+final survivors (val,sum) -> count; 7 distinct
+  81,486 173664
+  81,729 99792
+  108,486 20736
+  243,486 2592
+  243,729 6912
+  243,1215 11520
+  324,1215 5760
+gram survivors: above_mean 221184 at_mean 99792 max 9val/sum = 2187/486 = 4.5
+
+real	0m7.517s
+user	0m4.001s
+sys	0m0.038s

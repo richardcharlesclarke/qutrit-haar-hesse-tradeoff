@@ -1,0 +1,40 @@
+== 3-nogram: flags [nogram]
+p=65521 omega->16673 omega^2->48847
+  PC gram probe 1 det==0: 1
+  PC gram probe 2 det==0: 1
+  PC val 162
+  PC moment t=5 ok: 1
+  PC moment t=90396 ok: 1
+  PC moment t=90401 ok: 1
+  PC moment t=174236 ok: 1
+  PC distinct S6 images of A/001: 90
+positive control passes: 1
+candidate 13851 13 15309 137916 39393 ; 112 162 486
+candidate 13851 13 15309 137916 39393 ; 116 162 486
+candidate 13851 13 15309 137916 39393 ; 120 162 486
+candidate 9477 13 137916 3645 39393 ; 94 162 486
+candidate 9477 13 137916 3645 39393 ; 98 162 486
+candidate 9477 13 137916 3645 39393 ; 121 162 486
+rank 3 seeds 84 extensions 305760 fullcollcommuting 87168 inspected 218592 passfilter 2190960 (of which at_mean 0) killed_gram1 0 killed_gram2 0 after_gram 2190960 after_norrell 205392 (at_mean 0)
+rank 4 seeds 1889 extensions 75560 fullcollcommuting 27500 inspected 48060 passfilter 728584 (of which at_mean 0) killed_gram1 0 killed_gram2 0 after_gram 728584 after_norrell 200246 (at_mean 0)
+final survivors (val,sum) -> count; 15 distinct
+  54,324 205128
+  54,405 52992
+  162,486 20960
+  162,648 1218
+  162,729 104452
+  162,810 5742
+  162,891 624
+  162,1053 120
+  162,1215 6146
+  216,486 432
+  216,810 528
+  216,891 96
+  216,1215 6960
+  486,1458 48
+  486,2187 192
+gram survivors: above_mean 2919544 at_mean 0 max 9val/sum = 2187/486 = 4.5
+
+real	0m6.851s
+user	0m3.498s
+sys	0m0.037s

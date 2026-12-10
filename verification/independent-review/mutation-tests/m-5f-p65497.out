@@ -1,0 +1,19 @@
+== 5f-p65497: flags [p=65497]
+p=65497 omega->7690 omega^2->57806
+  PC gram probe 1 det==0: 1
+  PC gram probe 2 det==0: 1
+  PC val 162
+  PC moment t=5 ok: 1
+  PC moment t=90396 ok: 1
+  PC moment t=90401 ok: 1
+  PC moment t=174236 ok: 1
+  PC distinct S6 images of A/001: 90
+positive control passes: 1
+rank 3 seeds 84 extensions 305760 fullcollcommuting 87168 inspected 218592 passfilter 2190960 (of which at_mean 0) killed_gram1 2001300 killed_gram2 12 after_gram 189648 after_norrell 0 (at_mean 0)
+rank 4 seeds 1889 extensions 75560 fullcollcommuting 27500 inspected 48060 passfilter 728584 (of which at_mean 0) killed_gram1 697023 killed_gram2 25 after_gram 31536 after_norrell 0 (at_mean 0)
+final survivors (val,sum) -> count; 0 distinct
+gram survivors: above_mean 221184 at_mean 0 max 9val/sum = 2187/486 = 4.5
+
+real	0m8.296s
+user	0m3.796s
+sys	0m0.104s

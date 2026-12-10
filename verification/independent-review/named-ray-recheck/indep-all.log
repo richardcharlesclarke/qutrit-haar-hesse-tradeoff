@@ -1,0 +1,5 @@
+control [162. 162. 162. 162. 162. 162. 162. 162. 162.]
+rank 3 seeds 84 above_mean 2190960 generic_rank_one 189648 exact_norrell 0
+rank 4 seeds 1889 above_mean 728584 generic_rank_one 31536 exact_norrell 0
+python3 -B indep.py seeds.txt indep-all.out  9938.18s user 845.33s system 164% cpu 1:49:20.08 total
+exit=0

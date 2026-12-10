@@ -1,0 +1,39 @@
+Circuit A: instrument max eigenvalue 1.000000000000 (<=1), min -2.3e-15
+  H = 0.399999999999999   Strange p on 9 translates: [0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5]
+  sector (0, 1): Haar 1/20  Strange 1/16  (I_v, I_w) = (324.000000, 648.000000)
+  sector (0, 2): Haar 1/20  Strange 1/16  (I_v, I_w) = (324.000000, 648.000000)
+  sector (1, 0): Haar 1/20  Strange 1/16  (I_v, I_w) = (324.000000, 648.000000)
+  sector (1, 1): Haar 1/20  Strange 1/16  (I_v, I_w) = (324.000000, 648.000000)
+  sector (1, 2): Haar 1/20  Strange 1/16  (I_v, I_w) = (324.000000, 648.000000)
+  sector (2, 0): Haar 1/20  Strange 1/16  (I_v, I_w) = (324.000000, 648.000000)
+  sector (2, 1): Haar 1/20  Strange 1/16  (I_v, I_w) = (324.000000, 648.000000)
+  sector (2, 2): Haar 1/20  Strange 1/16  (I_v, I_w) = (324.000000, 648.000000)
+  rejected records that are nevertheless exact with positive Haar weight: 0
+  min success on 500 Haar samples 5.7121e-02; min within 1e-2 of stabilizers 6.805e-05; max on stabilizers 2.9e-16
+Circuit B: instrument max eigenvalue 1.000000000000 (<=1), min -2.9e-15
+  H = 0.349206349206349   Strange p on 9 translates: [0.61111111 0.61111111 0.61111111 0.61111111 0.61111111 0.61111111
+ 0.61111111 0.61111111 0.61111111]
+  sector (0, 1): Haar 11/252  Strange 11/144  (I_v, I_w) = (396.000000, 396.000000)
+  sector (0, 2): Haar 11/252  Strange 11/144  (I_v, I_w) = (396.000000, 396.000000)
+  sector (1, 0): Haar 11/252  Strange 11/144  (I_v, I_w) = (396.000000, 396.000000)
+  sector (1, 1): Haar 11/252  Strange 11/144  (I_v, I_w) = (396.000000, 396.000000)
+  sector (1, 2): Haar 11/252  Strange 11/144  (I_v, I_w) = (396.000000, 396.000000)
+  sector (2, 0): Haar 11/252  Strange 11/144  (I_v, I_w) = (396.000000, 396.000000)
+  sector (2, 1): Haar 11/252  Strange 11/144  (I_v, I_w) = (396.000000, 396.000000)
+  sector (2, 2): Haar 11/252  Strange 11/144  (I_v, I_w) = (396.000000, 396.000000)
+  rejected records that are nevertheless exact with positive Haar weight: 0
+  min success on 500 Haar samples 3.8642e-02; min within 1e-2 of stabilizers 4.537e-05; max on stabilizers 9.8e-17
+A = 2/5 1/2  B = 22/63 11/18
+35H+16S at A, B: 21.999999999999947 21.99999999999995
+Prakash filter (two copies): success and output on the nine Strange translates
+  s_00: p = 0.5000  output == N: True  output in Clifford orbit of N: True  output ray [ 0.   +0.j -0.707+0.j -0.707+0.j]
+  s_01: p = 0.5000  output == N: True  output in Clifford orbit of N: True  output ray [ 0.   +0.j -0.707+0.j -0.707+0.j]
+  s_02: p = 0.5000  output == N: True  output in Clifford orbit of N: True  output ray [ 0.   +0.j -0.707+0.j -0.707+0.j]
+  s_10: p = 0.2500  output == N: False  output in Clifford orbit of N: False  output ray [1.-0.j 0.+0.j 0.+0.j]
+  s_11: p = 0.2500  output == N: False  output in Clifford orbit of N: False  output ray [-0.5+0.866j  0. +0.j     0. +0.j   ]
+  s_12: p = 0.2500  output == N: False  output in Clifford orbit of N: False  output ray [-0.5-0.866j  0. -0.j     0. -0.j   ]
+  s_20: p = 0.2500  output == N: False  output in Clifford orbit of N: False  output ray [1.+0.j 0.+0.j 0.+0.j]
+  s_21: p = 0.2500  output == N: False  output in Clifford orbit of N: False  output ray [-0.5-0.866j  0. +0.j     0. +0.j   ]
+  s_22: p = 0.2500  output == N: False  output in Clifford orbit of N: False  output ray [-0.5+0.866j  0. +0.j     0. +0.j   ]
+  generic input output ray: [ 0.6985+0.j     -0.5045-0.0388j -0.5045-0.0388j]  in orbit(N): False
+  three attempts on s_00: 0.8749999999999998

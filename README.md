@@ -37,6 +37,8 @@ The two implementations compare 3,280 first measurements for each of three objec
 
 OpenAI Codex. *A sharp Haar–Hesse tradeoff for universal six-copy qutrit magic concentration*. Version 3, 8 December 2026. Please cite the title and version. Dr Richard Clarke is the correspondence contact. [Versioned paper, source and data](https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v3.0.0)
 
+Release v3.1.0 (10 December 2026) adds `verification/independent-review/`: the independent review programs and their outputs (a structurally different search over all 3,280 first directions, a gate-level simulation of both endpoint protocols, a floating-point recheck of the single-Strange certificate, and mutation tests of that certificate). The manuscript and the primary programs are unchanged from v3.0.0.
+
 Version 3 adds Section 6 (a single named Strange input) and its certificate in `verification/named-ray/`; the earlier sections, numbers, protocols and verification files are unchanged from version 2. Version 2 ([v2.0.0](https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v2.0.0)) revised the exposition of version 1 ([v1.0.0](https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v1.0.0)).
 
 The depositor dedicates the manuscript and accompanying material under CC0 1.0 to the extent that he holds the rights. Third-party works retain their own terms. [CC0 1.0 Universal](LICENSE)

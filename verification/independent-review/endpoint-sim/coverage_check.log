@@ -1,0 +1,4 @@
+k=1 record (0, 0, 1): |out|/|W| spread 3.3e-16 (value 0.8165); |out|/|V| spread 3.8e-01
+k=1 record (0, 1, 0): |out|/|W| spread 3.2e+00 (value 1.1226); |out|/|V| spread 6.7e-16
+k=2 record (0, 0, 1): |out|/|W| spread 3.3e-16 (value 0.8165); |out|/|V| spread 4.6e+00
+k=2 record (0, 1, 0): |out|/|W| spread 1.0e+00 (value 0.9189); |out|/|V| spread 1.4e-15

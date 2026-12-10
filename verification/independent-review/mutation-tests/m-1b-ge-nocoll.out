@@ -1,0 +1,27 @@
+== 1b-ge-nocoll: flags [ge nocoll matchA]
+p=65521 omega->16673 omega^2->48847
+  PC gram probe 1 det==0: 1
+  PC gram probe 2 det==0: 1
+  PC val 162
+  PC moment t=5 ok: 1
+  PC moment t=90396 ok: 1
+  PC moment t=90401 ok: 1
+  PC moment t=174236 ok: 1
+  PC distinct S6 images of A/001: 90
+positive control passes: 1
+candidate 309654 407242 337356 407208 481140 ; 17 54 486
+candidate 309654 407242 337356 407208 481140 ; 22 54 486
+candidate 309654 407242 337356 407208 481140 ; 46 54 486
+candidate 525609 364 527067 8019 21141 ; 49 162 1458
+candidate 525609 364 527067 8019 21141 ; 52 162 1458
+candidate 525609 364 527067 8019 21141 ; 68 162 1458
+rank 3 seeds 84 extensions 305760 fullcollcommuting 87168 inspected 305760 passfilter 8489328 (of which at_mean 6298368) killed_gram1 7930152 killed_gram2 24 after_gram 559152 after_norrell 63648 (at_mean 63648) S6-equal-to-A001 126
+rank 4 seeds 1889 extensions 75560 fullcollcommuting 27500 inspected 75560 passfilter 2611176 (of which at_mean 1882592) killed_gram1 2244446 killed_gram2 10 after_gram 366720 after_norrell 20592 (at_mean 20592) S6-equal-to-A001 0
+final survivors (val,sum) -> count; 2 distinct
+  54,486 80880
+  162,1458 3360
+gram survivors: above_mean 221184 at_mean 704688 max 9val/sum = 2187/486 = 4.5
+
+real	0m16.400s
+user	0m6.601s
+sys	0m0.044s

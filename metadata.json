@@ -5,10 +5,10 @@
   "description": "For exact universal six-copy qutrit magic concentration, the Pareto frontier for Haar success H and mean success S on the nine Hesse Strange states joins (2/5, 1/2) and (22/63, 11/18) with 35H + 16S = 22. The same frontier holds for minimum success over the nine states. No single protocol maximizes success on every pure nonstabilizer input. Every universally exact protocol has equal success on all nine Hesse Strange states, so the optimum at a single named Strange state is also 11/18.",
   "inLanguage": "en",
   "datePublished": "2026-11-26",
-  "dateModified": "2026-12-08",
-  "version": "3.0.0",
+  "dateModified": "2026-12-10",
+  "version": "3.1.0",
   "bookEdition": "Version 3 (8 December 2026)",
-  "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v3.0.0",
+  "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v3.1.0",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "about": "Quantum information and exact qutrit magic concentration",
   "keywords": [
