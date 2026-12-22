@@ -6,7 +6,7 @@ With six identical copies of an unknown pure nonstabilizer qutrit, no one stabil
 
 Version 3 adds the single-input answer: every such protocol succeeds equally often on all nine Strange states, so the best success on one specified Strange state is also **11/18** (Section 6, with its own computer-assisted certificate).
 
-For Haar-average success `H` and mean success `S` on the nine Strange states of the Hesse SIC, the sharp inequalities are `H ≤ 2/5`, `S ≤ 11/18`, and `35H + 16S ≤ 22`. Randomly choosing between the two endpoint circuits attains every point on the frontier. Replacing the nine-state mean with their minimum gives the same frontier. Each protocol must return the fixed target on every success and succeed with positive probability on every pure nonstabilizer input. The optimal success on one specified Strange state remains open under these rules.
+For Haar-average success `H` and mean success `S` on the nine Strange states of the Hesse SIC, the sharp inequalities are `H ≤ 2/5`, `S ≤ 11/18`, and `35H + 16S ≤ 22`. Randomly choosing between the two endpoint circuits attains every point on the frontier. Replacing the nine-state mean with their minimum gives the same frontier. Each protocol must return the fixed target on every success and succeed with positive probability on every pure nonstabilizer input.
 
 **Author**
 
@@ -36,6 +36,8 @@ The two implementations compare 3,280 first measurements for each of three objec
 ## Citation and reuse
 
 OpenAI Codex. *A sharp Haar–Hesse tradeoff for universal six-copy qutrit magic concentration*. Version 3, 8 December 2026. Please cite the title and version. Dr Richard Clarke is the correspondence contact. [Versioned paper, source and data](https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v3.0.0)
+
+Release v3.2.0 (22 December 2026) adds `verification/orientation-average/`: programs and logs supporting a further result. After averaging over the 216 Clifford rotations of the input, the better of the Haar-optimal protocol and the Strange-optimal protocol (the latter run on a randomly rotated input) is optimal at every input. The new computation is one more evaluation of the same recursion, with leaf weight (0,1), reproduced by three programs; see [its README](verification/orientation-average/README.md). The manuscript and all earlier programs are unchanged from v3.1.0.
 
 Release v3.1.0 (10 December 2026) adds `verification/independent-review/`: the independent review programs and their outputs (a structurally different search over all 3,280 first directions, a gate-level simulation of both endpoint protocols, a floating-point recheck of the single-Strange certificate, and mutation tests of that certificate). The manuscript and the primary programs are unchanged from v3.0.0.
 

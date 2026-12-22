@@ -5,10 +5,10 @@
   "description": "For exact universal six-copy qutrit magic concentration, the Pareto frontier for Haar success H and mean success S on the nine Hesse Strange states joins (2/5, 1/2) and (22/63, 11/18) with 35H + 16S = 22. The same frontier holds for minimum success over the nine states. No single protocol maximizes success on every pure nonstabilizer input. Every universally exact protocol has equal success on all nine Hesse Strange states, so the optimum at a single named Strange state is also 11/18.",
   "inLanguage": "en",
   "datePublished": "2026-11-26",
-  "dateModified": "2026-12-10",
-  "version": "3.1.0",
+  "dateModified": "2026-12-22",
+  "version": "3.2.0",
   "bookEdition": "Version 3 (8 December 2026)",
-  "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v3.1.0",
+  "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/releases/tag/v3.2.0",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "about": "Quantum information and exact qutrit magic concentration",
   "keywords": [
@@ -51,6 +51,14 @@
       "contributor": {
         "@type": "Organization",
         "name": "Anthropic Claude"
+      }
+    },
+    {
+      "@type": "Role",
+      "roleName": "Proof and verification programs for the orientation-averaged optimum (release v3.2.0)",
+      "contributor": {
+        "@type": "Organization",
+        "name": "Anthropic Claude Opus 5.5"
       }
     }
   ],
@@ -105,6 +113,12 @@
       "@type": "CreativeWork",
       "name": "Selected human research prompts",
       "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/blob/v3.0.0/process/USER-PROMPTS.md"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Checks for the orientation-averaged optimum (release v3.2.0)",
+      "programmingLanguage": "Python and C++17",
+      "url": "https://github.com/richardcharlesclarke/qutrit-haar-hesse-tradeoff/tree/v3.2.0/verification/orientation-average"
     }
   ],
   "citation": "https://www.alphaxiv.org/abs/2611.six-copy-qutrit-magic-concentration",

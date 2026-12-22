@@ -1,0 +1,12 @@
+monomial formula max error 1.4054930452880936e-11
+Eq.(modes) consistency k=1 4.3885418357208765e-17
+Eq.(modes) consistency k=2 7.850462293418876e-17
+protocol A tree k=1: accepted 18, (a,b) = (np.float64(0.6), np.float64(0.7999999999999999))
+protocol A tree k=2: accepted 18, (a,b) = (np.float64(0.6000000000000001), np.float64(0.7999999999999999))
+protocol B tree k=1: accepted 16, equals paper list: True, (a,b) = (0.7333333333333333, 0.4888888888888887)
+protocol B tree k=2: accepted 16, equals paper list: True, (a,b) = (0.7333333333333334, 0.48888888888888876)
+p_B - max(p_A,p_Bbar): max 0.005874 at 30 random inputs
+near s: max (p_B - max)/max = 0.04029; count exceeding 108/300
+trial 0: per-sector (a,b) min/max [[0.033, 0.022], [0.667, 0.667]]; x=0.4917 y=0.4528; |pbar-(xv+yw)| max 6.11e-16; pbar<=max(pA,pBbar): True; p itself deviates from pbar by 0.120
+trial 1: per-sector (a,b) min/max [[0.4, 0.311], [0.667, 0.733]]; x=0.5583 y=0.4556; |pbar-(xv+yw)| max 5.55e-16; pbar<=max(pA,pBbar): True; p itself deviates from pbar by 0.089
+trial 2: per-sector (a,b) min/max [[0.033, 0.022], [0.633, 0.667]]; x=0.4125 y=0.4167; |pbar-(xv+yw)| max 8.88e-16; pbar<=max(pA,pBbar): True; p itself deviates from pbar by 0.141

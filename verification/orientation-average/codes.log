@@ -1,0 +1,11 @@
+norms v 20 w 30
+isotropic planes 298480 (expect 298480), leaves 322358400, accepted 973960
+weights (v 1, w 0): max 0.733333333  protocolA 0.600000000 protocolB 0.733333333  best roots 30
+weights (v 0, w 1): max 0.800000000  protocolA 0.800000000 protocolB 0.488888889  best roots 40
+weights (v 1, w 1): max 1.400000000  protocolA 1.400000000 protocolB 1.222222222  best roots 15
+weights (v 7, w 3): max 6.600000000  protocolA 6.600000000 protocolB 6.600000000  best roots 30
+weights (v 2, w 1): max 2.000000000  protocolA 2.000000000 protocolB 1.955555556  best roots 15
+weights (v 1, w 2): max 2.200000000  protocolA 2.200000000 protocolB 1.711111111  best roots 15
+weights (v 1, w 4): max 3.800000000  protocolA 3.800000000 protocolB 2.688888889  best roots 15
+weights (v 3, w 1): max 2.688888889  protocolA 2.600000000 protocolB 2.688888889  best roots 15
+weights (v 5, w 3): max 5.400000000  protocolA 5.400000000 protocolB 5.133333333  best roots 15

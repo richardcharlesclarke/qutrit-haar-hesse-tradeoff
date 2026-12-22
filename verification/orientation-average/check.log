@@ -1,0 +1,45 @@
+ok    single-qutrit Clifford group modulo phase has 216 elements (expect 216)
+ok    12 single-qutrit stabilizer states (expect 12)
+ok    the 12 stabilizer sixth powers are linearly independent
+ok    P_v is a projector of rank 8
+ok    P_w is a projector of rank 8
+ok    P_v P_w = 0
+ok    P_v + P_w = Q (complement of the stabilizer span in Sym^6)
+ok    P_v and P_w commute with all 216 Cliffords (max error 6.6e-15)
+ok    commutant of the Clifford group on Q has dimension 2.000000 (expect 2)
+ok    D multiplies V_1 by 1 and W_1 by w^2: distinct phases on the v and w' modes of sector (1,0)
+ok    v(s) = 0.833333333333 (5/6), w(s) = -6.5e-18 (0)
+ok    Norrell input: v = 0.277777777778 (5/18), w = 0.416666666667 (5/12); p_A = 1/2, p_Bbar = 11/27, ratio 27/22
+ok    Haar means: E v = E w = tr P / 28 = 2/7
+ok    Clifford orbit of the Norrell ray has 36 rays (expect 36)
+ok    protocol A: [18, 18] exact records (expect 18, 18)
+ok    protocol B: [16, 16] exact records (expect 16, 16)
+ok    protocol B at k=1 accepts exactly the 16 records listed in the paper
+ok    p_A = (3/5) v + (4/5) w at 400 random inputs (A built from its tree)
+ok    p_A(s) = 1/2
+ok    p_B(s) = 11/18
+ok    orbit average of p_B = (11/15) v + (22/45) w at 40 random inputs (216 rotations each)
+info  p_B itself is NOT Clifford invariant: max deviation from its orbit average 0.053 of the largest value
+info  4000 Haar inputs: |p_B - p_Bbar|/p_Bbar max 0.174, mean 0.044; unaveraged B exceeds max(p_A, p_Bbar) on 0.041 of inputs, by up to a factor 1.0472
+ok    scope limit is real: the non-covariant protocol B beats the orientation-averaged bound at some inputs
+ok    vertices computed from the three support values: [(0, 0), (0, 648), (324, 648), (396, 0), (396, 396)]
+ok    without y<=4/5 the point (I_v,I_w)=(0,810), i.e. (x,y)=(0,1), would not be excluded by the paper's bounds
+ok    polygon vertices satisfy I_v<=396, I_w<=648, 7I_v+2I_w<=3564
+ok    B is the corner I_v=396 on the joint line
+ok    A is the corner I_w=648 on the joint line
+ok    the Haar bound 3I_v+2I_w<=2268 is implied (redundant) and touches the polygon only at A
+ok    A <-> (x,y) = (3/5,4/5), B <-> (11/15,22/45)
+ok    for every nonnegative weight pair on a 41x41 grid the polygon maximum sits at A or B
+ok    vectorized v, w agree with the projector forms
+info  200000 Haar inputs: A better on 0.9380; A better iff 7w >= 3v; max B/A 1.220521 (bound 11/9 = 1.222222); max A/B 1.227273 (bound 18/11 = 1.636364)
+info  sample range of w/v: [0.0021, 1.5000]; Haar means v 0.2859, w 0.2855 (2/7 = 0.2857)
+ok    B/A never exceeds 11/9 on the sample
+ok    column_search exited normally
+ok    column_search with leaf weight (0,1): 3280 roots, max score 648, attained by 40 roots (expect 3280 roots, max 648)
+info  column_search score histogram {216: 360, 234: 30, 252: 540, 288: 315, 378: 1290, 396: 540, 432: 45, 486: 120, 648: 40}
+ok    projector_search exited normally
+ok    projector_search with leaf weight (0,1): 3280 roots, max score 648, attained by 40 roots (expect 3280 roots, max 648)
+info  projector_search score histogram {216: 360, 234: 30, 252: 540, 288: 315, 378: 1290, 396: 540, 432: 45, 486: 120, 648: 40}
+ok    the two programs give the same multiset of 3,280 root scores
+
+ALL CHECKS PASSED
